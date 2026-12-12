@@ -1,0 +1,30 @@
+{
+  "name": "mori-launch-film",
+  "version": "1.0.0",
+  "description": "Mori Macro — launch film (Remotion)",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.481",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.481"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "audio": "python3 scripts/build_audio.py",
+    "render:vertical": "remotion render PromoVertical out/mori-launch-vertical-1080x1920.mp4 --crf 18",
+    "render:landscape": "remotion render PromoLandscape out/mori-launch-landscape-1920x1080.mp4 --crf 18",
+    "render:store": "remotion render PromoStorePortrait out/mori-launch-store-886x1920.mp4 --crf 18",
+    "render:store-wide": "remotion render PromoStoreLandscape out/mori-launch-store-1920x886.mp4 --crf 18",
+    "render:all": "npm run render:vertical && npm run render:landscape && npm run render:store && npm run render:store-wide",
+    "appstore": "bash scripts/appstore_cut.sh"
+  }
+}
