@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "product": "Tallyboard",
+  "source": "reference",
+  "seed": 1,
+  "fps": 30,
+  "durationInFrames": 300,
+  "duration": 10.0,
+  "compositions": [
+    {
+      "aspect": "16:9",
+      "id": "Promo16x9",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "quality": {
+    "name": "final",
+    "crf": 18,
+    "scale": 1.0
+  },
+  "style": {
+    "ground": "#F7F5F0",
+    "ground2": "#FFFFFF",
+    "ink": "#111418",
+    "inkSoft": "#727273",
+    "accent": "#1F8A70",
+    "line": "#E3DFD6",
+    "dark": false,
+    "preset": "paper",
+    "fontHead": "Inter",
+    "fontFile": "fonts/product.ttf",
+    "fontSource": "public/fonts/Inter.ttf",
+    "source": "THEME.json"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "kind": "statement",
+      "purpose": "beat 1, following reference S01",
+      "source": "reference S01 0:00.0–0:02.4",
+      "ref": "S01",
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 0,
+      "durationInFrames": 72,
+      "transition": {
+        "type": "none",
+        "frames": 0
+      },
+      "props": {
+        "text": "Where did this month go?",
+        "eyebrow": "Every receipt, somewhere",
+        "_t": {
+          "text": 0.35,
+          "small": 1.4
+        }
+      },
+      "claims": []
+    },
+    {
+      "id": "s02",
+      "kind": "screen",
+      "purpose": "beat 2, following reference S02",
+      "source": "reference S02 0:03.0–0:04.8",
+      "ref": "S02",
+      "deviation": null,
+      "shots": [
+        "web-home"
+      ],
+      "illustrative": false,
+      "from": 72,
+      "durationInFrames": 72,
+      "transition": {
+        "type": "fade",
+        "frames": 18,
+        "easing": "linear"
+      },
+      "props": {
+        "media": "captured/web/home-desktop.png",
+        "device": "browser",
+        "camera": "push",
+        "_shots": [
+          "web-home"
+        ],
+        "_t": {
+          "callouts": []
+        },
+        "_media": {
+          "captured/web/home-desktop.png": 1.77778
+        }
+      },
+      "claims": []
+    },
+    {
+      "id": "s03",
+      "kind": "screen",
+      "purpose": "beat 3, following reference S03",
+      "source": "reference S03 0:05.4–0:07.0",
+      "ref": "S03",
+      "deviation": null,
+      "shots": [
+        "web-reports"
+      ],
+      "illustrative": false,
+      "from": 144,
+      "durationInFrames": 66,
+      "transition": {
+        "type": "wipe",
+        "frames": 18,
+        "direction": "left",
+        "sweep": false,
+        "easing": "linear"
+      },
+      "props": {
+        "media": "captured/web/reports-desktop.png",
+        "device": "browser",
+        "camera": "push",
+        "_shots": [
+          "web-reports"
+        ],
+        "_t": {
+          "callouts": []
+        },
+        "_media": {
+          "captured/web/reports-desktop.png": 1.77778
+        }
+      },
+      "claims": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "s04",
+      "kind": "lockup",
+      "purpose": "beat 4, following reference S04",
+      "source": "reference S04 0:07.8–0:10.0",
+      "ref": "S04",
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 210,
+      "durationInFrames": 90,
+      "transition": {
+        "type": "dip",
+        "frames": 24,
+        "color": "black"
+      },
+      "props": {
+        "name": "Tallyboard",
+        "line": "Drop. Group. Export.",
+        "_t": {
+          "logo": 0.3,
+          "name": 0.8,
+          "line": 1.9,
+          "cta": 3.0
+        }
+      },
+      "claims": []
+    }
+  ],
+  "narration": {
+    "enabled": false,
+    "reason": "audio mode 'effects': no voice-over",
+    "lines": []
+  },
+  "audioPolicy": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "sound": {
+    "cues": [
+      {
+        "fx": "whoosh",
+        "at": 2.45,
+        "vol": 0.3,
+        "scene": "s02",
+        "why": "camera move"
+      },
+      {
+        "fx": "whoosh",
+        "at": 4.7,
+        "vol": 0.4,
+        "scene": "s03",
+        "why": "typography wipe"
+      },
+      {
+        "fx": "whoosh",
+        "at": 4.85,
+        "vol": 0.3,
+        "scene": "s03",
+        "why": "camera move"
+      },
+      {
+        "fx": "ascent",
+        "at": 7.4,
+        "vol": 0.3,
+        "scene": "s04",
+        "why": "final resolve"
+      },
+      {
+        "fx": "sparkle",
+        "at": 7.8,
+        "vol": 0.4,
+        "scene": "s04",
+        "why": "name resolves"
+      }
+    ],
+    "ambience": false
+  },
+  "audio": {
+    "src": "audio/master.wav"
+  }
+}

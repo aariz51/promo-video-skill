@@ -1,0 +1,99 @@
+{
+  "product": "Tallyboard",
+  "mode": "autonomous",
+  "qa": "PASS",
+  "audio": {
+    "mode": "voiceover",
+    "voiceover": true,
+    "soundEffects": true,
+    "music": false
+  },
+  "files": [
+    {
+      "path": "videos/promo-16x9.mp4",
+      "bytes": 4272706,
+      "sha256": "0225848b53991f24f975940993bbf2281e1fb25dfcda624ba043f874a2a26608"
+    },
+    {
+      "path": "videos/promo-store-portrait.mp4",
+      "bytes": 3513555,
+      "sha256": "03aa3111c4bc1c49d6139dfcdc7dfe3a28d69fee904a34e6f19f0273d45aa5e0"
+    },
+    {
+      "path": "CREATIVE_DIRECTION.md",
+      "bytes": 4726
+    },
+    {
+      "path": "PRODUCT_ANALYSIS.md",
+      "bytes": 1674
+    },
+    {
+      "path": "THEME_ANALYSIS.md",
+      "bytes": 2746
+    },
+    {
+      "path": "THEME.json",
+      "bytes": 8033
+    },
+    {
+      "path": "ASSET_INVENTORY.md",
+      "bytes": 1196
+    },
+    {
+      "path": "SCREENSHOT_MANIFEST.json",
+      "bytes": 6309
+    },
+    {
+      "path": "storyboard.md",
+      "bytes": 1361
+    },
+    {
+      "path": "narration.txt",
+      "bytes": 125
+    },
+    {
+      "path": "product-brief.md",
+      "bytes": 1118
+    },
+    {
+      "path": "creative-prompt.md",
+      "bytes": 3748
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 2396
+    },
+    {
+      "path": "render-config.json",
+      "bytes": 6540
+    },
+    {
+      "path": "promo.config.json",
+      "bytes": 543
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 1855
+    },
+    {
+      "path": "validation.json",
+      "bytes": 6374
+    },
+    {
+      "path": "screenshots/web-home.png",
+      "bytes": 47748,
+      "source": "captured",
+      "usedInFilm": false
+    },
+    {
+      "path": "screenshots/web-reports.png",
+      "bytes": 38293,
+      "source": "captured",
+      "usedInFilm": true
+    },
+    {
+      "path": "remotion/",
+      "note": "editable Remotion project (npm ci; npx remotion studio)"
+    }
+  ]
+}

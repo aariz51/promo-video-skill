@@ -1,0 +1,277 @@
+{
+  "result": "PASS",
+  "product": "Tallyboard",
+  "source": "framework",
+  "reference": null,
+  "audioPolicy": {
+    "mode": "voiceover",
+    "voiceover": true,
+    "soundEffects": true,
+    "music": false
+  },
+  "duration": 15.5,
+  "fps": 30,
+  "scenes": 5,
+  "checks": [
+    {
+      "id": "render",
+      "verifies": "every requested file exists and is non-empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "encoding",
+      "verifies": "resolution, frame rate, duration, decode, black and frozen stretches, audio stream per mode",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "timeline",
+      "verifies": "scene timing adds up; no scene under 0.5 s",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "motion",
+      "verifies": "every scene animates between its start, middle and end, and none is empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "transitions",
+      "verifies": "each planned transition is measured in the file where the plan puts it",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "narration",
+      "verifies": "voice lines match the plan and the audio mode, sit in their scenes, never overlap",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "audio",
+      "verifies": "mix sources match the audio mode; no music; silence between cues",
+      "status": "PASS",
+      "messages": []
+    }
+  ],
+  "videos": {
+    "16:9": {
+      "file": "out/promo-16x9.mp4",
+      "bytes": 4272706,
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "duration": 15.552,
+      "audio": {
+        "codec": "aac",
+        "channels": 2
+      },
+      "meanVolume": -22.3,
+      "motion": [
+        {
+          "scene": "open",
+          "change": 0.0094,
+          "detail": 0.00745,
+          "frames": [
+            0.07,
+            1.23,
+            2.4
+          ]
+        },
+        {
+          "scene": "title",
+          "change": 0.0162,
+          "detail": 0.01383,
+          "frames": [
+            3.07,
+            3.73,
+            4.9
+          ]
+        },
+        {
+          "scene": "screen",
+          "change": 0.019,
+          "detail": 0.01038,
+          "frames": [
+            5.57,
+            6.73,
+            8.4
+          ]
+        },
+        {
+          "scene": "flow",
+          "change": 0.0129,
+          "detail": 0.01142,
+          "frames": [
+            9.17,
+            10.23,
+            11.9
+          ]
+        },
+        {
+          "scene": "lockup",
+          "change": 0.0287,
+          "detail": 0.00704,
+          "frames": [
+            12.87,
+            13.73,
+            15.4
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "scene": "title",
+          "planned": "fade",
+          "at": 2.5,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "screen",
+          "planned": "push left",
+          "at": 5.0,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "flow",
+          "planned": "wipe right",
+          "at": 8.5,
+          "observed": "wipe-right",
+          "ok": true
+        },
+        {
+          "scene": "lockup",
+          "planned": "dip black",
+          "at": 12.0,
+          "observed": "dip-black",
+          "ok": true
+        }
+      ],
+      "stills": [
+        "qa/frames/16x9/01-open-a.jpg",
+        "qa/frames/16x9/01-open-b.jpg",
+        "qa/frames/16x9/02-title-a.jpg",
+        "qa/frames/16x9/02-title-b.jpg",
+        "qa/frames/16x9/03-screen-a.jpg",
+        "qa/frames/16x9/03-screen-b.jpg",
+        "qa/frames/16x9/04-flow-a.jpg",
+        "qa/frames/16x9/04-flow-b.jpg",
+        "qa/frames/16x9/05-lockup-a.jpg",
+        "qa/frames/16x9/05-lockup-b.jpg"
+      ]
+    },
+    "store-portrait": {
+      "file": "out/promo-store-portrait.mp4",
+      "bytes": 3513555,
+      "width": 886,
+      "height": 1920,
+      "codec": "h264",
+      "fps": 30.0,
+      "duration": 15.552,
+      "audio": {
+        "codec": "aac",
+        "channels": 2
+      },
+      "meanVolume": -22.3,
+      "motion": [
+        {
+          "scene": "open",
+          "change": 0.009,
+          "detail": 0.00817,
+          "frames": [
+            0.07,
+            1.23,
+            2.4
+          ]
+        },
+        {
+          "scene": "title",
+          "change": 0.0109,
+          "detail": 0.01164,
+          "frames": [
+            3.07,
+            3.73,
+            4.9
+          ]
+        },
+        {
+          "scene": "screen",
+          "change": 0.0067,
+          "detail": 0.00587,
+          "frames": [
+            5.57,
+            6.73,
+            8.4
+          ]
+        },
+        {
+          "scene": "flow",
+          "change": 0.0198,
+          "detail": 0.01346,
+          "frames": [
+            9.17,
+            10.23,
+            11.9
+          ]
+        },
+        {
+          "scene": "lockup",
+          "change": 0.0242,
+          "detail": 0.00836,
+          "frames": [
+            12.87,
+            13.73,
+            15.4
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "scene": "title",
+          "planned": "fade",
+          "at": 2.5,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "screen",
+          "planned": "push left",
+          "at": 5.0,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "flow",
+          "planned": "wipe right",
+          "at": 8.5,
+          "observed": "wipe-right",
+          "ok": true
+        },
+        {
+          "scene": "lockup",
+          "planned": "dip black",
+          "at": 12.0,
+          "observed": "dip-black",
+          "ok": true
+        }
+      ],
+      "stills": [
+        "qa/frames/store-portrait/01-open-a.jpg",
+        "qa/frames/store-portrait/01-open-b.jpg",
+        "qa/frames/store-portrait/02-title-a.jpg",
+        "qa/frames/store-portrait/02-title-b.jpg",
+        "qa/frames/store-portrait/03-screen-a.jpg",
+        "qa/frames/store-portrait/03-screen-b.jpg",
+        "qa/frames/store-portrait/04-flow-a.jpg",
+        "qa/frames/store-portrait/04-flow-b.jpg",
+        "qa/frames/store-portrait/05-lockup-a.jpg",
+        "qa/frames/store-portrait/05-lockup-b.jpg"
+      ]
+    }
+  }
+}

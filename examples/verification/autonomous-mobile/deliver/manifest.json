@@ -1,0 +1,96 @@
+{
+  "product": "Tallyboard",
+  "mode": "autonomous",
+  "qa": "PASS",
+  "audio": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "files": [
+    {
+      "path": "videos/promo-9x16.mp4",
+      "bytes": 4640618,
+      "sha256": "3b76a2c4748cafd398bd3f107b358b13d840fe17a8db10c90d5777abe7b9359f"
+    },
+    {
+      "path": "CREATIVE_DIRECTION.md",
+      "bytes": 1119
+    },
+    {
+      "path": "PRODUCT_ANALYSIS.md",
+      "bytes": 1308
+    },
+    {
+      "path": "THEME_ANALYSIS.md",
+      "bytes": 2315
+    },
+    {
+      "path": "THEME.json",
+      "bytes": 4004
+    },
+    {
+      "path": "ASSET_INVENTORY.md",
+      "bytes": 1266
+    },
+    {
+      "path": "SCREENSHOT_MANIFEST.json",
+      "bytes": 3400
+    },
+    {
+      "path": "storyboard.md",
+      "bytes": 1276
+    },
+    {
+      "path": "narration.txt",
+      "bytes": 52
+    },
+    {
+      "path": "product-brief.md",
+      "bytes": 1060
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 2392
+    },
+    {
+      "path": "render-config.json",
+      "bytes": 5960
+    },
+    {
+      "path": "promo.config.json",
+      "bytes": 525
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 1672
+    },
+    {
+      "path": "validation.json",
+      "bytes": 3870
+    },
+    {
+      "path": "screenshots/ios-launch.png",
+      "bytes": 139767,
+      "source": "captured",
+      "usedInFilm": false
+    },
+    {
+      "path": "screenshots/ios-history.png",
+      "bytes": 121250,
+      "source": "captured",
+      "usedInFilm": false
+    },
+    {
+      "path": "screenshots/ios-result.png",
+      "bytes": 133005,
+      "source": "captured",
+      "usedInFilm": true
+    },
+    {
+      "path": "remotion/",
+      "note": "editable Remotion project (npm ci; npx remotion studio)"
+    }
+  ]
+}

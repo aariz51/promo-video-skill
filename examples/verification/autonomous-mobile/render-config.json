@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "product": "Tallyboard",
+  "source": "framework",
+  "seed": 3,
+  "fps": 30,
+  "durationInFrames": 465,
+  "duration": 15.5,
+  "compositions": [
+    {
+      "aspect": "9:16",
+      "id": "Promo9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "quality": {
+    "name": "final",
+    "crf": 18,
+    "scale": 1.0
+  },
+  "style": {
+    "ground": "#F7F5F0",
+    "ground2": "#FFFFFF",
+    "ink": "#111418",
+    "inkSoft": "#727273",
+    "accent": "#1F8A70",
+    "line": "#D2D1CD",
+    "dark": false,
+    "preset": "paper",
+    "fontHead": "Inter",
+    "fontFile": null,
+    "source": "THEME.json"
+  },
+  "scenes": [
+    {
+      "id": "open",
+      "kind": "statement",
+      "purpose": "the question before the name",
+      "source": null,
+      "ref": null,
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 0,
+      "durationInFrames": 75,
+      "transition": {
+        "type": "none",
+        "frames": 0
+      },
+      "props": {
+        "text": "Where did this month go?",
+        "eyebrow": "Every receipt, somewhere",
+        "_t": {
+          "text": 0.35,
+          "small": 1.4
+        }
+      },
+      "claims": []
+    },
+    {
+      "id": "title",
+      "kind": "title",
+      "purpose": "the name lands",
+      "source": null,
+      "ref": null,
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 75,
+      "durationInFrames": 75,
+      "transition": {
+        "type": "fade",
+        "frames": 15
+      },
+      "props": {
+        "name": "Tallyboard",
+        "tagline": "Receipts in. A finished report out.",
+        "_t": {
+          "name": 0.5,
+          "tagline": 1.5
+        }
+      },
+      "claims": []
+    },
+    {
+      "id": "screen",
+      "kind": "screen",
+      "purpose": "the real report view",
+      "source": null,
+      "ref": null,
+      "deviation": null,
+      "shots": [
+        "ios-result"
+      ],
+      "illustrative": false,
+      "from": 150,
+      "durationInFrames": 105,
+      "transition": {
+        "type": "push",
+        "frames": 15,
+        "direction": "left"
+      },
+      "props": {
+        "media": "captured/mobile/ios-result.png",
+        "device": "phone",
+        "camera": "push",
+        "callouts": [
+          {
+            "x": 0.216,
+            "y": 0.49,
+            "label": "Export CSV"
+          }
+        ],
+        "focus": {
+          "x": 0.3,
+          "y": 0.45
+        },
+        "_shots": [
+          "ios-result"
+        ],
+        "_t": {
+          "callouts": [
+            1.2
+          ]
+        },
+        "_media": {
+          "captured/mobile/ios-result.png": 0.45995
+        }
+      },
+      "claims": [
+        "C2"
+      ]
+    },
+    {
+      "id": "flow",
+      "kind": "flow",
+      "purpose": "receipts to report",
+      "source": null,
+      "ref": null,
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 255,
+      "durationInFrames": 105,
+      "transition": {
+        "type": "wipe",
+        "frames": 18,
+        "direction": "right"
+      },
+      "props": {
+        "title": "From receipts to a report",
+        "steps": [
+          {
+            "label": "Drop receipts"
+          },
+          {
+            "label": "Grouped by category"
+          },
+          {
+            "label": "Monthly report"
+          }
+        ],
+        "_t": {
+          "steps": [
+            0.5,
+            1.15,
+            1.8
+          ]
+        }
+      },
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "lockup",
+      "kind": "lockup",
+      "purpose": "close on the name",
+      "source": null,
+      "ref": null,
+      "deviation": null,
+      "shots": [],
+      "illustrative": false,
+      "from": 360,
+      "durationInFrames": 105,
+      "transition": {
+        "type": "dip",
+        "frames": 24,
+        "color": "black"
+      },
+      "props": {
+        "name": "Tallyboard",
+        "line": "Drop. Group. Export.",
+        "_t": {
+          "logo": 0.3,
+          "name": 0.8,
+          "line": 1.9,
+          "cta": 3.0
+        }
+      },
+      "claims": []
+    }
+  ],
+  "narration": {
+    "enabled": false,
+    "reason": "audio mode 'effects': no voice-over",
+    "lines": []
+  },
+  "audioPolicy": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "sound": {
+    "cues": [
+      {
+        "fx": "thud",
+        "at": 3.0,
+        "vol": 0.5,
+        "scene": "title",
+        "why": "the name lands"
+      },
+      {
+        "fx": "sparkle",
+        "at": 3.15,
+        "vol": 0.3,
+        "scene": "title",
+        "why": "light sweep"
+      },
+      {
+        "fx": "whoosh",
+        "at": 4.8,
+        "vol": 0.5,
+        "scene": "screen",
+        "why": "push transition"
+      },
+      {
+        "fx": "whoosh",
+        "at": 5.05,
+        "vol": 0.3,
+        "scene": "screen",
+        "why": "camera move"
+      },
+      {
+        "fx": "pop2",
+        "at": 6.2,
+        "vol": 0.55,
+        "scene": "screen",
+        "why": "callout appears"
+      },
+      {
+        "fx": "whoosh",
+        "at": 8.4,
+        "vol": 0.4,
+        "scene": "flow",
+        "why": "typography wipe"
+      },
+      {
+        "fx": "pop",
+        "at": 9.0,
+        "vol": 0.6,
+        "scene": "flow",
+        "why": "step activates"
+      },
+      {
+        "fx": "pop",
+        "at": 9.65,
+        "vol": 0.6,
+        "scene": "flow",
+        "why": "step activates"
+      },
+      {
+        "fx": "chime",
+        "at": 10.3,
+        "vol": 0.6,
+        "scene": "flow",
+        "why": "result resolves"
+      },
+      {
+        "fx": "ascent",
+        "at": 12.4,
+        "vol": 0.3,
+        "scene": "lockup",
+        "why": "final resolve"
+      },
+      {
+        "fx": "sparkle",
+        "at": 12.8,
+        "vol": 0.4,
+        "scene": "lockup",
+        "why": "name resolves"
+      }
+    ],
+    "ambience": false
+  },
+  "audio": {
+    "src": null
+  }
+}

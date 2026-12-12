@@ -1,0 +1,290 @@
+{
+  "root": "../tallyboard",
+  "fileCount": 18,
+  "projectType": "web-app",
+  "frameworks": [
+    "Next.js",
+    "React",
+    "Tailwind CSS"
+  ],
+  "languages": {
+    ".tsx": 6,
+    ".md": 1,
+    ".json": 1,
+    ".js": 1,
+    ".css": 1,
+    ".ts": 1
+  },
+  "manifests": {
+    "package.json": {
+      "type": "npm",
+      "name": "tallyboard",
+      "description": "Turns receipts into a categorised monthly expense report.",
+      "version": "1.2.0",
+      "bin": null,
+      "dependencies": [
+        "next",
+        "react",
+        "tailwindcss"
+      ]
+    }
+  },
+  "readme": {
+    "path": "README.md",
+    "title": "Tallyboard",
+    "intro": "Tallyboard turns a folder of receipts into a categorised monthly expense report.",
+    "headings": [
+      "Tallyboard"
+    ],
+    "codeCommands": []
+  },
+  "docs": [],
+  "skills": [],
+  "routes": [
+    {
+      "route": "/",
+      "source": "app/page.tsx"
+    },
+    {
+      "route": "/admin",
+      "source": "app/admin/page.tsx"
+    },
+    {
+      "route": "/login",
+      "source": "app/login/page.tsx"
+    },
+    {
+      "route": "/reports",
+      "source": "app/reports/page.tsx"
+    },
+    {
+      "route": "/settings",
+      "source": "app/settings/page.tsx"
+    },
+    {
+      "route": "/team",
+      "source": "app/team/page.tsx"
+    }
+  ],
+  "screens": [],
+  "launch": {
+    "command": "npm run dev",
+    "cwd": ".",
+    "script": "node server.js --port 53976",
+    "url": "http://localhost:53976",
+    "source": "package.json"
+  },
+  "assets": {
+    "logos": [
+      {
+        "path": "public/logo.png",
+        "size": [
+          64,
+          64
+        ],
+        "bytes": 167,
+        "role": "logo"
+      }
+    ],
+    "screenshots": [
+      {
+        "path": "public/screenshots/dashboard.png",
+        "size": [
+          320,
+          200
+        ],
+        "bytes": 672,
+        "role": "screenshot"
+      },
+      {
+        "path": "public/screenshots/report.png",
+        "size": [
+          320,
+          200
+        ],
+        "bytes": 668,
+        "role": "screenshot"
+      }
+    ],
+    "images": [],
+    "videos": [],
+    "fonts": [
+      "public/fonts/Inter.ttf"
+    ]
+  },
+  "brand": {
+    "colors": [
+      {
+        "value": "#1f8a70",
+        "count": 2,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#111418",
+        "count": 2,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#f7f5f0",
+        "count": 2,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#ffffff",
+        "count": 2,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#f2a541",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#e3dfd6",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#d64545",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#2e9e5b",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#0f1412",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#eef3f1",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#3fbf9b",
+        "count": 1,
+        "source": "styles/globals.css"
+      },
+      {
+        "value": "#18201d",
+        "count": 1,
+        "source": "styles/globals.css"
+      }
+    ],
+    "cssVariables": [
+      {
+        "name": "--brand",
+        "value": "#1F8A70",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--ink",
+        "value": "#111418",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--paper",
+        "value": "#F7F5F0",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--background",
+        "value": "#F7F5F0",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--foreground",
+        "value": "#111418",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--primary",
+        "value": "#1F8A70",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--primary-foreground",
+        "value": "#FFFFFF",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--accent",
+        "value": "#F2A541",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--card",
+        "value": "#FFFFFF",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--border",
+        "value": "#E3DFD6",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--destructive",
+        "value": "#D64545",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--success",
+        "value": "#2E9E5B",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--background",
+        "value": "#0F1412",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--foreground",
+        "value": "#EEF3F1",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--primary",
+        "value": "#3FBF9B",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--card",
+        "value": "#18201D",
+        "source": "styles/globals.css"
+      },
+      {
+        "name": "--border",
+        "value": "#26302C",
+        "source": "styles/globals.css"
+      }
+    ],
+    "fontFamilies": [
+      "Inter"
+    ]
+  },
+  "tests": {
+    "count": 1,
+    "sample": [
+      "tests/report.test.ts"
+    ]
+  },
+  "envVariables": [
+    {
+      "name": "DATABASE_URL",
+      "source": ".env.example"
+    },
+    {
+      "name": "EXPORT_BUCKET",
+      "source": ".env.example"
+    }
+  ],
+  "existingVideoCode": [],
+  "skippedForSecurity": [
+    ".env",
+    "api key.txt"
+  ]
+}

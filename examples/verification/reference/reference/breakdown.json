@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "source": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4",
+  "video": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4",
+  "fingerprint": "161559ee3119132945a4d118",
+  "analysis": {
+    "fps": 25.0,
+    "sig": [
+      64,
+      36
+    ],
+    "cut": 0.1,
+    "grad": 0.006,
+    "change": 0.05,
+    "decodedSeconds": 10.0,
+    "frames": 250,
+    "adaptive": {
+      "noise": 0.0,
+      "contrast": 0.0,
+      "gradual": 0.0012,
+      "cut": 0.03,
+      "structured": 0.008
+    }
+  },
+  "metadata": {
+    "duration": 10.0,
+    "fps": 25.0,
+    "width": 320,
+    "height": 180,
+    "aspect": "16:9",
+    "videoCodec": "h264",
+    "audio": {
+      "present": true,
+      "codec": "aac",
+      "channels": 1
+    },
+    "estimatedFrames": 250,
+    "captions": {
+      "available": false,
+      "source": "none available",
+      "lines": 0
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 2.4,
+      "duration": 2.4,
+      "measured": {
+        "fade": "fades in from black over 0.52s",
+        "motionEnergy": 0.0,
+        "camera": "static hold",
+        "cameraEstimate": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "scale": 1.0,
+          "steps": 15,
+          "changedSteps": 0,
+          "explainedSteps": 0
+        },
+        "brightness": 0.098,
+        "mean": "#091A3D",
+        "palette": [
+          {
+            "hex": "#101030",
+            "share": 1.0
+          }
+        ]
+      },
+      "frames": [
+        {
+          "t": 0.04,
+          "role": "start",
+          "file": "frames/S01-start-t0000_04.jpg"
+        },
+        {
+          "t": 1.2,
+          "role": "mid",
+          "file": "frames/S01-mid-t0001_20.jpg"
+        },
+        {
+          "t": 2.36,
+          "role": "end",
+          "file": "frames/S01-end-t0002_36.jpg"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 3.0,
+      "end": 4.8,
+      "duration": 1.8,
+      "measured": {
+        "fade": null,
+        "motionEnergy": 0.0,
+        "camera": "static hold",
+        "cameraEstimate": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "scale": 1.0,
+          "steps": 15,
+          "changedSteps": 0,
+          "explainedSteps": 0
+        },
+        "brightness": 0.569,
+        "mean": "#E47D20",
+        "palette": [
+          {
+            "hex": "#F07030",
+            "share": 1.0
+          }
+        ]
+      },
+      "frames": [
+        {
+          "t": 3.04,
+          "role": "start",
+          "file": "frames/S02-start-t0003_04.jpg"
+        },
+        {
+          "t": 3.9,
+          "role": "mid",
+          "file": "frames/S02-mid-t0003_90.jpg"
+        },
+        {
+          "t": 4.76,
+          "role": "end",
+          "file": "frames/S02-end-t0004_76.jpg"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 5.4,
+      "end": 7.0,
+      "duration": 1.6,
+      "measured": {
+        "fade": null,
+        "motionEnergy": 0.0,
+        "camera": "static hold",
+        "cameraEstimate": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "scale": 1.0,
+          "steps": 13,
+          "changedSteps": 0,
+          "explainedSteps": 0
+        },
+        "brightness": 0.365,
+        "mean": "#1B8346",
+        "palette": [
+          {
+            "hex": "#109050",
+            "share": 1.0
+          }
+        ]
+      },
+      "frames": [
+        {
+          "t": 5.44,
+          "role": "start",
+          "file": "frames/S03-start-t0005_44.jpg"
+        },
+        {
+          "t": 6.2,
+          "role": "mid",
+          "file": "frames/S03-mid-t0006_20.jpg"
+        },
+        {
+          "t": 6.96,
+          "role": "end",
+          "file": "frames/S03-end-t0006_96.jpg"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 7.8,
+      "end": 10.0,
+      "duration": 2.2,
+      "measured": {
+        "fade": null,
+        "motionEnergy": 0.0,
+        "camera": "static hold",
+        "cameraEstimate": {
+          "dx": 0.0,
+          "dy": 0.0,
+          "scale": 1.0,
+          "steps": 18,
+          "changedSteps": 0,
+          "explainedSteps": 0
+        },
+        "brightness": 0.682,
+        "mean": "#AEAEAE",
+        "palette": [
+          {
+            "hex": "#B0B0B0",
+            "share": 1.0
+          }
+        ]
+      },
+      "frames": [
+        {
+          "t": 7.84,
+          "role": "start",
+          "file": "frames/S04-start-t0007_84.jpg"
+        },
+        {
+          "t": 8.9,
+          "role": "mid",
+          "file": "frames/S04-mid-t0008_90.jpg"
+        },
+        {
+          "t": 9.94,
+          "role": "end",
+          "file": "frames/S04-end-t0009_94.jpg"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "type": "dissolve",
+      "start": 2.4,
+      "end": 3.0,
+      "detail": {
+        "alpha": [
+          0.06,
+          0.13,
+          0.2,
+          0.27,
+          0.34,
+          0.4,
+          0.47,
+          0.53,
+          0.6,
+          0.66,
+          0.73,
+          0.8,
+          0.86,
+          0.93
+        ],
+        "residual": 0.0
+      },
+      "id": "T01",
+      "from": "S01",
+      "to": "S02",
+      "duration": 0.6,
+      "frames": [
+        {
+          "t": 2.36,
+          "role": "before",
+          "file": "frames/T01-before-t0002_36.jpg"
+        },
+        {
+          "t": 2.7,
+          "role": "during",
+          "file": "frames/T01-during-t0002_70.jpg"
+        },
+        {
+          "t": 3.04,
+          "role": "after",
+          "file": "frames/T01-after-t0003_04.jpg"
+        }
+      ]
+    },
+    {
+      "type": "wipe-left",
+      "start": 4.8,
+      "end": 5.4,
+      "detail": {
+        "coverage": [
+          0.06,
+          0.12,
+          0.2,
+          0.27,
+          0.33,
+          0.39,
+          0.47,
+          0.53,
+          0.59,
+          0.67,
+          0.73,
+          0.8,
+          0.86,
+          0.94
+        ],
+        "informativeLines": 64
+      },
+      "id": "T02",
+      "from": "S02",
+      "to": "S03",
+      "duration": 0.6,
+      "frames": [
+        {
+          "t": 4.76,
+          "role": "before",
+          "file": "frames/T02-before-t0004_76.jpg"
+        },
+        {
+          "t": 5.1,
+          "role": "during",
+          "file": "frames/T02-during-t0005_10.jpg"
+        },
+        {
+          "t": 5.44,
+          "role": "after",
+          "file": "frames/T02-after-t0005_44.jpg"
+        }
+      ]
+    },
+    {
+      "type": "dip-black",
+      "start": 7.0,
+      "end": 7.8,
+      "detail": {
+        "minLuma": 0.0
+      },
+      "id": "T03",
+      "from": "S03",
+      "to": "S04",
+      "duration": 0.8,
+      "frames": [
+        {
+          "t": 6.96,
+          "role": "before",
+          "file": "frames/T03-before-t0006_96.jpg"
+        },
+        {
+          "t": 7.4,
+          "role": "during",
+          "file": "frames/T03-during-t0007_40.jpg"
+        },
+        {
+          "t": 7.84,
+          "role": "after",
+          "file": "frames/T03-after-t0007_84.jpg"
+        }
+      ]
+    }
+  ],
+  "conventions": {
+    "opening": {
+      "type": "fade-in",
+      "from": "black",
+      "start": 0.0,
+      "end": 0.52
+    },
+    "closing": null
+  },
+  "uniform": [
+    {
+      "t": 0.625,
+      "file": "frames/U01-t0000_62.jpg"
+    },
+    {
+      "t": 1.875,
+      "file": "frames/U02-t0001_88.jpg"
+    },
+    {
+      "t": 3.125,
+      "file": "frames/U03-t0003_12.jpg"
+    },
+    {
+      "t": 4.375,
+      "file": "frames/U04-t0004_38.jpg"
+    },
+    {
+      "t": 5.625,
+      "file": "frames/U05-t0005_62.jpg"
+    },
+    {
+      "t": 6.875,
+      "file": "frames/U06-t0006_88.jpg"
+    },
+    {
+      "t": 8.125,
+      "file": "frames/U07-t0008_12.jpg"
+    },
+    {
+      "t": 9.375,
+      "file": "frames/U08-t0009_38.jpg"
+    }
+  ],
+  "contactSheets": [
+    {
+      "file": "sheets/scenes-01.jpg",
+      "kind": "scenes",
+      "cells": [
+        {
+          "label": "S01",
+          "t": 1.2
+        },
+        {
+          "label": "S02",
+          "t": 3.9
+        },
+        {
+          "label": "S03",
+          "t": 6.2
+        },
+        {
+          "label": "S04",
+          "t": 8.9
+        }
+      ]
+    },
+    {
+      "file": "sheets/transitions-01.jpg",
+      "kind": "transitions",
+      "cells": [
+        {
+          "label": "T01",
+          "t": 2.36
+        },
+        {
+          "label": "T01",
+          "t": 2.7
+        },
+        {
+          "label": "T01",
+          "t": 3.04
+        },
+        {
+          "label": "T02",
+          "t": 4.76
+        },
+        {
+          "label": "T02",
+          "t": 5.1
+        },
+        {
+          "label": "T02",
+          "t": 5.44
+        },
+        {
+          "label": "T03",
+          "t": 6.96
+        },
+        {
+          "label": "T03",
+          "t": 7.4
+        },
+        {
+          "label": "T03",
+          "t": 7.84
+        }
+      ]
+    },
+    {
+      "file": "sheets/uniform-01.jpg",
+      "kind": "uniform",
+      "cells": [
+        {
+          "label": "U01",
+          "t": 0.625
+        },
+        {
+          "label": "U02",
+          "t": 1.875
+        },
+        {
+          "label": "U03",
+          "t": 3.125
+        },
+        {
+          "label": "U04",
+          "t": 4.375
+        },
+        {
+          "label": "U05",
+          "t": 5.625
+        },
+        {
+          "label": "U06",
+          "t": 6.875
+        },
+        {
+          "label": "U07",
+          "t": 8.125
+        },
+        {
+          "label": "U08",
+          "t": 9.375
+        }
+      ]
+    }
+  ],
+  "motionSpec": {
+    "measured": true,
+    "duration": 10.0,
+    "sceneCount": 4,
+    "averageScene": 2.0,
+    "sceneDurations": {
+      "min": 1.6,
+      "p25": 1.65,
+      "median": 2.0,
+      "p75": 2.35,
+      "max": 2.4
+    },
+    "boundariesPerMinute": 18.0,
+    "byQuarter": [
+      {
+        "from": 0.0,
+        "to": 2.5,
+        "boundaries": 1,
+        "perMinute": 24.0
+      },
+      {
+        "from": 2.5,
+        "to": 5.0,
+        "boundaries": 1,
+        "perMinute": 24.0
+      },
+      {
+        "from": 5.0,
+        "to": 7.5,
+        "boundaries": 1,
+        "perMinute": 24.0
+      },
+      {
+        "from": 7.5,
+        "to": 10.0,
+        "boundaries": 0,
+        "perMinute": 0.0
+      }
+    ],
+    "beatIntervals": [
+      3.0,
+      2.4,
+      2.4
+    ],
+    "transitionVocabulary": {
+      "dissolve": 1,
+      "wipe-left": 1,
+      "dip-black": 1
+    },
+    "hardCutShare": 0.0,
+    "gradualTransitionSeconds": 0.667,
+    "cameraVocabulary": {
+      "static hold": 4
+    },
+    "motionEnergy": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "opening": {
+      "type": "fade-in",
+      "from": "black",
+      "start": 0.0,
+      "end": 0.52
+    },
+    "closing": {
+      "type": "ends on picture",
+      "lastScene": 2.2
+    }
+  },
+  "cached": false
+}

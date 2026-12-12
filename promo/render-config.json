@@ -1,0 +1,875 @@
+{
+  "version": 1,
+  "product": "promo-video",
+  "source": "framework",
+  "seed": 11,
+  "fps": 30,
+  "durationInFrames": 2610,
+  "duration": 87.0,
+  "compositions": [
+    {
+      "aspect": "16:9",
+      "id": "Promo16x9",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "quality": {
+    "name": "final",
+    "crf": 18,
+    "scale": 1.0
+  },
+  "style": {
+    "ground": "#070A14",
+    "ground2": "#101629",
+    "ink": "#EEF1FA",
+    "inkSoft": "#8F97AE",
+    "accent": "#FFB547",
+    "line": "#222A40",
+    "dark": true,
+    "preset": "midnight",
+    "fontHead": "Inter"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "purpose": "visual mystery: real names from a repository orbit a point of light, freeze, one line",
+      "source": "framework §4 beat 1",
+      "from": 0,
+      "durationInFrames": 240,
+      "transition": {
+        "type": "none",
+        "frames": 0
+      },
+      "props": {
+        "line": "Somewhere in this code is a film.",
+        "accent": [
+          "film"
+        ],
+        "freezeAt": 4.4,
+        "fragments": [
+          "README.md",
+          "package.json",
+          "SKILL.md",
+          "src/scenes",
+          "Screen.tsx",
+          "tests/",
+          "npm run dev",
+          "LICENSE",
+          "docs/",
+          "fonts/",
+          "Remotion",
+          "React"
+        ],
+        "_t": {
+          "freeze": 4.4,
+          "line": 5.0
+        }
+      },
+      "claims": []
+    },
+    {
+      "id": "title",
+      "kind": "title",
+      "purpose": "the name lands in silence",
+      "source": "framework §4 beat 2",
+      "from": 240,
+      "durationInFrames": 150,
+      "transition": {
+        "type": "light",
+        "frames": 24
+      },
+      "props": {
+        "name": "promo-video",
+        "tagline": "Type /promo-video. Your repository becomes a launch film.",
+        "_t": {
+          "name": 0.5,
+          "tagline": 1.5
+        }
+      },
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "shape",
+      "kind": "statement",
+      "purpose": "the shape of the product is its interface: one question, everything else read from the repo",
+      "source": "framework §4 beat 3",
+      "from": 390,
+      "durationInFrames": 180,
+      "transition": {
+        "type": "fade",
+        "frames": 15
+      },
+      "props": {
+        "eyebrow": "All it asks",
+        "text": "One question.",
+        "accent": [
+          "One"
+        ],
+        "size": "xl",
+        "small": "“Do you have a YouTube video you want to use as visual inspiration?”",
+        "_t": {
+          "text": 0.35,
+          "small": 1.4
+        }
+      },
+      "claims": [
+        "C1"
+      ]
+    },
+    {
+      "id": "scan",
+      "kind": "terminal",
+      "purpose": "proof: the real scan of this repository, secrets left unread",
+      "source": "framework §4 beat 4 · §6",
+      "from": 570,
+      "durationInFrames": 270,
+      "transition": {
+        "type": "push",
+        "frames": 18
+      },
+      "props": {
+        "title": "Promo-Video",
+        "lines": [
+          {
+            "type": "cmd",
+            "text": "promo scan"
+          },
+          {
+            "type": "out",
+            "text": "Type: agent-skill · frameworks: React, Remotion"
+          },
+          {
+            "type": "out",
+            "text": "Routes: 0 · screens: 1 · skills: 1 · tests: 2"
+          },
+          {
+            "type": "out",
+            "text": "Launch: npm run dev http://localhost:3000"
+          },
+          {
+            "type": "dim",
+            "text": "Not read (secret-like names): 1 file(s)"
+          },
+          {
+            "type": "ok",
+            "text": "Wrote product-scan.json"
+          }
+        ],
+        "caption": "Evidence first. Secrets never.",
+        "_t": {
+          "lines": [
+            {
+              "type": "cmd",
+              "at": 0.5,
+              "typeFor": 0.45
+            },
+            {
+              "type": "out",
+              "at": 1.3
+            },
+            {
+              "type": "out",
+              "at": 1.58
+            },
+            {
+              "type": "out",
+              "at": 1.86
+            },
+            {
+              "type": "dim",
+              "at": 2.14
+            },
+            {
+              "type": "ok",
+              "at": 2.42
+            }
+          ]
+        }
+      },
+      "claims": [
+        "C2",
+        "C13"
+      ]
+    },
+    {
+      "id": "pipeline",
+      "kind": "flow",
+      "purpose": "hero demonstration, part one: input, process, result",
+      "source": "framework §4 beat 5 · §6",
+      "from": 840,
+      "durationInFrames": 300,
+      "transition": {
+        "type": "push",
+        "frames": 18
+      },
+      "props": {
+        "title": "Code in. Film out.",
+        "steps": [
+          {
+            "label": "Repository",
+            "kind": "input",
+            "lines": [
+              "257 files scanned",
+              "secrets skipped"
+            ]
+          },
+          {
+            "label": "Product brief",
+            "lines": [
+              "every claim cites",
+              "a file that exists"
+            ]
+          },
+          {
+            "label": "Timeline",
+            "lines": [
+              "13 scene primitives",
+              "one shared clock"
+            ]
+          },
+          {
+            "label": "Film",
+            "kind": "result",
+            "lines": [
+              "render → QA"
+            ]
+          }
+        ],
+        "_t": {
+          "steps": [
+            0.5,
+            3.1,
+            5.7,
+            8.3
+          ]
+        }
+      },
+      "claims": [
+        "C3",
+        "C10",
+        "C13"
+      ]
+    },
+    {
+      "id": "result",
+      "kind": "screen",
+      "purpose": "hero demonstration, part two: the real result, a film this skill made about itself, playing",
+      "source": "framework §4 beat 5",
+      "from": 1140,
+      "durationInFrames": 330,
+      "transition": {
+        "type": "zoom",
+        "frames": 18
+      },
+      "props": {
+        "media": "films/inspired-open.mp4",
+        "device": "desktop",
+        "camera": "hold",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "caption": "A film it made from this repository.",
+        "_t": {
+          "callouts": []
+        },
+        "_media": {
+          "films/inspired-open.mp4": 1.77778
+        }
+      },
+      "claims": [
+        "C12"
+      ]
+    },
+    {
+      "id": "range",
+      "kind": "montage",
+      "purpose": "second domain: same repository, two creative sources, two different films",
+      "source": "framework §4 beat 6",
+      "from": 1470,
+      "durationInFrames": 240,
+      "transition": {
+        "type": "fade",
+        "frames": 15
+      },
+      "props": {
+        "title": "Same code. Two sources. Two films.",
+        "layout": "grid",
+        "items": [
+          {
+            "media": "films/framework-6.0.jpg",
+            "label": "framework"
+          },
+          {
+            "media": "films/framework-40.jpg",
+            "label": "framework"
+          },
+          {
+            "media": "films/framework-88.jpg",
+            "label": "framework"
+          },
+          {
+            "media": "films/inspired-22.jpg",
+            "label": "inspiration"
+          },
+          {
+            "media": "films/inspired-45.jpg",
+            "label": "inspiration"
+          },
+          {
+            "media": "films/inspired-62.jpg",
+            "label": "inspiration"
+          }
+        ],
+        "_t": {
+          "items": [
+            0.3,
+            0.44,
+            0.58,
+            0.72,
+            0.86,
+            1.0
+          ]
+        },
+        "_media": {
+          "films/framework-6.0.jpg": 1.77778,
+          "films/framework-40.jpg": 1.77778,
+          "films/framework-88.jpg": 1.77778,
+          "films/inspired-22.jpg": 1.77778,
+          "films/inspired-45.jpg": 1.77778,
+          "films/inspired-62.jpg": 1.77778
+        }
+      },
+      "claims": [
+        "C5",
+        "C12"
+      ]
+    },
+    {
+      "id": "refuse",
+      "kind": "terminal",
+      "purpose": "unexpected capability: it refuses an unsourced number",
+      "source": "framework §4 beat 7",
+      "from": 1710,
+      "durationInFrames": 240,
+      "transition": {
+        "type": "wipe",
+        "frames": 15
+      },
+      "props": {
+        "title": "Promo-Video",
+        "lines": [
+          {
+            "type": "dim",
+            "text": "# timeline.json: \"Renders in 3 minutes.\""
+          },
+          {
+            "type": "cmd",
+            "text": "promo check timeline"
+          },
+          {
+            "type": "out",
+            "text": "[error] scene 'refuse': shows or says a number"
+          },
+          {
+            "type": "out",
+            "text": "        without citing a claim id (numbers need sources)"
+          },
+          {
+            "type": "out",
+            "text": "1 error(s). Fix them and re-run."
+          }
+        ],
+        "caption": "No source, no number.",
+        "_t": {
+          "lines": [
+            {
+              "type": "dim",
+              "at": 0.5
+            },
+            {
+              "type": "cmd",
+              "at": 0.78,
+              "typeFor": 0.71
+            },
+            {
+              "type": "out",
+              "at": 1.84
+            },
+            {
+              "type": "out",
+              "at": 2.12
+            },
+            {
+              "type": "out",
+              "at": 2.4
+            }
+          ]
+        }
+      },
+      "claims": [
+        "C4"
+      ]
+    },
+    {
+      "id": "formats",
+      "kind": "montage",
+      "purpose": "one timeline, three formats: real stills of one scene",
+      "source": "framework §4 beat 12 · §3",
+      "from": 1950,
+      "durationInFrames": 210,
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      },
+      "props": {
+        "title": "One timeline. Every format.",
+        "layout": "row",
+        "items": [
+          {
+            "media": "formats/pipeline-16x9.png",
+            "label": "16:9 · 1920 × 1080"
+          },
+          {
+            "media": "formats/pipeline-9x16.png",
+            "label": "9:16"
+          },
+          {
+            "media": "formats/pipeline-1x1.png",
+            "label": "1:1"
+          }
+        ],
+        "_t": {
+          "items": [
+            0.3,
+            0.44,
+            0.58
+          ]
+        },
+        "_media": {
+          "formats/pipeline-16x9.png": 1.77778,
+          "formats/pipeline-9x16.png": 0.5625,
+          "formats/pipeline-1x1.png": 1.0
+        }
+      },
+      "claims": [
+        "C7"
+      ]
+    },
+    {
+      "id": "silence",
+      "kind": "statement",
+      "purpose": "trust: no background music, and how QA proves it",
+      "source": "framework §10 · §4 beat 12",
+      "from": 2160,
+      "durationInFrames": 210,
+      "transition": {
+        "type": "light",
+        "frames": 24
+      },
+      "props": {
+        "eyebrow": "Sound",
+        "text": "No background music.",
+        "accent": [
+          "No"
+        ],
+        "size": "xl",
+        "small": "Effects tied to the picture, and a voice. Between them, QA requires the mix below −45 dBFS.",
+        "_t": {
+          "text": 0.35,
+          "small": 1.4
+        }
+      },
+      "claims": [
+        "C8"
+      ]
+    },
+    {
+      "id": "lockup",
+      "kind": "lockup",
+      "purpose": "the light returns; the name; the three ideas; the command",
+      "source": "framework §4 beat 13",
+      "from": 2370,
+      "durationInFrames": 240,
+      "transition": {
+        "type": "fade",
+        "frames": 15
+      },
+      "props": {
+        "name": "promo-video",
+        "line": "Read. Direct. Prove.",
+        "cta": "/promo-video",
+        "small": "Open source · MIT",
+        "_t": {
+          "logo": 0.3,
+          "name": 0.8,
+          "line": 1.9,
+          "cta": 3.0
+        }
+      },
+      "claims": [
+        "C14"
+      ]
+    }
+  ],
+  "narration": {
+    "enabled": true,
+    "reason": null,
+    "lines": [
+      {
+        "at": 5.4,
+        "text": "The story is already in your code.",
+        "scene": "hook",
+        "windowEnd": 8.4
+      },
+      {
+        "at": 14.4,
+        "text": "It asks one thing. The rest, it reads.",
+        "scene": "shape",
+        "windowEnd": 19.4
+      },
+      {
+        "at": 24.0,
+        "text": "It reads only what the code can prove.",
+        "scene": "scan",
+        "windowEnd": 28.4
+      },
+      {
+        "at": 32.6,
+        "text": "Code in. A brief, a timeline, and a film out.",
+        "scene": "pipeline",
+        "windowEnd": 38.4
+      },
+      {
+        "at": 44.2,
+        "text": "This film was made by the skill, about itself.",
+        "scene": "result",
+        "windowEnd": 49.4
+      },
+      {
+        "at": 50.2,
+        "text": "Give it a film you admire. It borrows the grammar, never the footage.",
+        "scene": "range",
+        "windowEnd": 57.4
+      },
+      {
+        "at": 62.6,
+        "text": "No source, no number.",
+        "scene": "refuse",
+        "windowEnd": 65.4
+      },
+      {
+        "at": 82.2,
+        "text": "Point it at your repository.",
+        "scene": "lockup",
+        "windowEnd": 87.4
+      }
+    ]
+  },
+  "sound": {
+    "cues": [
+      {
+        "fx": "rise",
+        "at": 0.2,
+        "vol": 0.3,
+        "scene": "hook",
+        "why": "the point of light appears"
+      },
+      {
+        "fx": "riser",
+        "at": 2.8,
+        "vol": 0.4,
+        "scene": "hook",
+        "why": "fragments accelerate"
+      },
+      {
+        "fx": "thud",
+        "at": 4.4,
+        "vol": 0.75,
+        "scene": "hook",
+        "why": "everything freezes"
+      },
+      {
+        "fx": "riser",
+        "at": 6.9,
+        "vol": 0.45,
+        "scene": "title",
+        "why": "tension into a light transition"
+      },
+      {
+        "fx": "sparkle",
+        "at": 8.0,
+        "vol": 0.35,
+        "scene": "title",
+        "why": "light bloom peaks"
+      },
+      {
+        "fx": "thud",
+        "at": 8.5,
+        "vol": 0.5,
+        "scene": "title",
+        "why": "the name lands"
+      },
+      {
+        "fx": "sparkle",
+        "at": 8.65,
+        "vol": 0.3,
+        "scene": "title",
+        "why": "light sweep"
+      },
+      {
+        "fx": "whoosh",
+        "at": 18.8,
+        "vol": 0.5,
+        "scene": "scan",
+        "why": "push transition"
+      },
+      {
+        "fx": "type",
+        "at": 19.5,
+        "vol": 0.55,
+        "scene": "scan",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 19.59,
+        "vol": 0.55,
+        "scene": "scan",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 19.68,
+        "vol": 0.55,
+        "scene": "scan",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 19.77,
+        "vol": 0.55,
+        "scene": "scan",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 19.86,
+        "vol": 0.55,
+        "scene": "scan",
+        "why": "keystroke"
+      },
+      {
+        "fx": "tick2",
+        "at": 20.3,
+        "vol": 0.35,
+        "scene": "scan",
+        "why": "output line"
+      },
+      {
+        "fx": "tick2",
+        "at": 20.58,
+        "vol": 0.35,
+        "scene": "scan",
+        "why": "output line"
+      },
+      {
+        "fx": "tick2",
+        "at": 20.86,
+        "vol": 0.35,
+        "scene": "scan",
+        "why": "output line"
+      },
+      {
+        "fx": "tick2",
+        "at": 21.14,
+        "vol": 0.35,
+        "scene": "scan",
+        "why": "output line"
+      },
+      {
+        "fx": "chime",
+        "at": 21.42,
+        "vol": 0.45,
+        "scene": "scan",
+        "why": "success line"
+      },
+      {
+        "fx": "whoosh",
+        "at": 27.8,
+        "vol": 0.5,
+        "scene": "pipeline",
+        "why": "push transition"
+      },
+      {
+        "fx": "pop",
+        "at": 28.5,
+        "vol": 0.6,
+        "scene": "pipeline",
+        "why": "step activates"
+      },
+      {
+        "fx": "pop",
+        "at": 31.1,
+        "vol": 0.6,
+        "scene": "pipeline",
+        "why": "step activates"
+      },
+      {
+        "fx": "pop",
+        "at": 33.7,
+        "vol": 0.6,
+        "scene": "pipeline",
+        "why": "step activates"
+      },
+      {
+        "fx": "chime",
+        "at": 36.3,
+        "vol": 0.6,
+        "scene": "pipeline",
+        "why": "result resolves"
+      },
+      {
+        "fx": "whoosh",
+        "at": 37.8,
+        "vol": 0.5,
+        "scene": "result",
+        "why": "zoom transition"
+      },
+      {
+        "fx": "drag",
+        "at": 49.3,
+        "vol": 0.5,
+        "scene": "range",
+        "why": "cards fan out"
+      },
+      {
+        "fx": "whoosh",
+        "at": 56.9,
+        "vol": 0.4,
+        "scene": "refuse",
+        "why": "typography wipe"
+      },
+      {
+        "fx": "tick2",
+        "at": 57.5,
+        "vol": 0.35,
+        "scene": "refuse",
+        "why": "output line"
+      },
+      {
+        "fx": "type",
+        "at": 57.78,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 57.881,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 57.983,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 58.084,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 58.186,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 58.287,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "type",
+        "at": 58.389,
+        "vol": 0.55,
+        "scene": "refuse",
+        "why": "keystroke"
+      },
+      {
+        "fx": "tick2",
+        "at": 58.84,
+        "vol": 0.35,
+        "scene": "refuse",
+        "why": "output line"
+      },
+      {
+        "fx": "tick2",
+        "at": 59.12,
+        "vol": 0.35,
+        "scene": "refuse",
+        "why": "output line"
+      },
+      {
+        "fx": "tick2",
+        "at": 59.4,
+        "vol": 0.35,
+        "scene": "refuse",
+        "why": "output line"
+      },
+      {
+        "fx": "drag",
+        "at": 65.3,
+        "vol": 0.5,
+        "scene": "formats",
+        "why": "cards fan out"
+      },
+      {
+        "fx": "riser",
+        "at": 70.9,
+        "vol": 0.45,
+        "scene": "silence",
+        "why": "tension into a light transition"
+      },
+      {
+        "fx": "sparkle",
+        "at": 72.0,
+        "vol": 0.35,
+        "scene": "silence",
+        "why": "light bloom peaks"
+      },
+      {
+        "fx": "ascent",
+        "at": 79.4,
+        "vol": 0.3,
+        "scene": "lockup",
+        "why": "final resolve"
+      },
+      {
+        "fx": "sparkle",
+        "at": 79.8,
+        "vol": 0.4,
+        "scene": "lockup",
+        "why": "name resolves"
+      }
+    ],
+    "ambience": false
+  },
+  "audio": {
+    "src": null
+  }
+}

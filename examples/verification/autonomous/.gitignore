@@ -1,0 +1,13 @@
+# regenerable pipeline output
+build/
+out/
+deliver/
+qa/frames/
+qa/stills/
+inspiration/watch/
+# measured evidence of a third-party video: regenerate with `promo watch`
+reference/frames/
+reference/sheets/
+# third-party transcript and local paths: regenerate with `promo watch`
+inspiration/evidence.json
+inspiration/watch-report.md

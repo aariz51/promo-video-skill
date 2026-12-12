@@ -1,0 +1,169 @@
+{
+  "result": "PASS",
+  "product": "Tallyboard",
+  "source": "framework",
+  "reference": null,
+  "audioPolicy": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "duration": 15.5,
+  "fps": 30,
+  "scenes": 5,
+  "checks": [
+    {
+      "id": "render",
+      "verifies": "every requested file exists and is non-empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "encoding",
+      "verifies": "resolution, frame rate, duration, decode, black and frozen stretches, audio stream per mode",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "timeline",
+      "verifies": "scene timing adds up; no scene under 0.5 s",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "motion",
+      "verifies": "every scene animates between its start, middle and end, and none is empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "transitions",
+      "verifies": "each planned transition is measured in the file where the plan puts it",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "narration",
+      "verifies": "voice lines match the plan and the audio mode, sit in their scenes, never overlap",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "audio",
+      "verifies": "mix sources match the audio mode; no music; silence between cues",
+      "status": "PASS",
+      "messages": []
+    }
+  ],
+  "videos": {
+    "9:16": {
+      "file": "out/promo-9x16.mp4",
+      "bytes": 4640618,
+      "width": 1080,
+      "height": 1920,
+      "codec": "h264",
+      "fps": 30.0,
+      "duration": 15.552,
+      "audio": {
+        "codec": "aac",
+        "channels": 2
+      },
+      "meanVolume": -25.8,
+      "motion": [
+        {
+          "scene": "open",
+          "change": 0.0105,
+          "detail": 0.00969,
+          "frames": [
+            0.07,
+            1.23,
+            2.4
+          ]
+        },
+        {
+          "scene": "title",
+          "change": 0.0127,
+          "detail": 0.01268,
+          "frames": [
+            3.07,
+            3.73,
+            4.9
+          ]
+        },
+        {
+          "scene": "screen",
+          "change": 0.084,
+          "detail": 0.04271,
+          "frames": [
+            5.57,
+            6.73,
+            8.4
+          ]
+        },
+        {
+          "scene": "flow",
+          "change": 0.0196,
+          "detail": 0.01536,
+          "frames": [
+            9.17,
+            10.23,
+            11.9
+          ]
+        },
+        {
+          "scene": "lockup",
+          "change": 0.0256,
+          "detail": 0.00925,
+          "frames": [
+            12.87,
+            13.73,
+            15.4
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "scene": "title",
+          "planned": "fade",
+          "at": 2.5,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "screen",
+          "planned": "push left",
+          "at": 5.0,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "flow",
+          "planned": "wipe right",
+          "at": 8.5,
+          "observed": "wipe-right",
+          "ok": true
+        },
+        {
+          "scene": "lockup",
+          "planned": "dip black",
+          "at": 12.0,
+          "observed": "dip-black",
+          "ok": true
+        }
+      ],
+      "stills": [
+        "qa/frames/9x16/01-open-a.jpg",
+        "qa/frames/9x16/01-open-b.jpg",
+        "qa/frames/9x16/02-title-a.jpg",
+        "qa/frames/9x16/02-title-b.jpg",
+        "qa/frames/9x16/03-screen-a.jpg",
+        "qa/frames/9x16/03-screen-b.jpg",
+        "qa/frames/9x16/04-flow-a.jpg",
+        "qa/frames/9x16/04-flow-b.jpg",
+        "qa/frames/9x16/05-lockup-a.jpg",
+        "qa/frames/9x16/05-lockup-b.jpg"
+      ]
+    }
+  }
+}

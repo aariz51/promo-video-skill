@@ -1,0 +1,33 @@
+{
+  "product": {
+    "root": "../tallyboard",
+    "name": "Tallyboard"
+  },
+  "decided": [
+    "product",
+    "reference",
+    "audio",
+    "provider",
+    "formats"
+  ],
+  "reference": {
+    "kind": "file",
+    "source": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4"
+  },
+  "inspiration": {
+    "url": null
+  },
+  "audio": {
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "voice": {
+    "provider": "none"
+  },
+  "format": {
+    "aspects": [
+      "16:9"
+    ]
+  }
+}

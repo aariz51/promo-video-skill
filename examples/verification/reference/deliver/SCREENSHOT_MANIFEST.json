@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "stage": "PRODUCT_THEME_DISCOVERY",
+  "completedAt": "2026-10-21T19:10:35Z",
+  "product": "Tallyboard",
+  "web": {
+    "status": "captured",
+    "stage": null,
+    "limitations": [
+      "/admin: behind a login; not captured (no test account was provided)"
+    ],
+    "launch": {
+      "how": "started `npm run dev` in .",
+      "url": "http://localhost:53976",
+      "log": "build/launch.log"
+    },
+    "platform": "web",
+    "url": "http://localhost:53976",
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "final": "http://localhost:53976/",
+        "title": "Home · Tallyboard",
+        "heading": "Where did this month go?",
+        "textLength": 252,
+        "ctas": [
+          "Open report",
+          "Start a report"
+        ],
+        "errors": [],
+        "brokenAssets": [],
+        "finding": "renders"
+      },
+      {
+        "route": "/reports",
+        "status": 200,
+        "final": "http://localhost:53976/reports",
+        "title": "October report · Tallyboard",
+        "heading": "$2,418.60 this month",
+        "textLength": 144,
+        "ctas": [
+          "Open report",
+          "Export CSV"
+        ],
+        "errors": [],
+        "brokenAssets": [],
+        "finding": "renders"
+      },
+      {
+        "route": "/team",
+        "status": 404,
+        "final": "http://localhost:53976/team",
+        "finding": "unavailable (HTTP 404)"
+      },
+      {
+        "route": "/admin",
+        "status": 200,
+        "final": "http://localhost:53976/login",
+        "finding": "requires authentication (redirected to /login)"
+      },
+      {
+        "route": "/login",
+        "status": 200,
+        "final": "http://localhost:53976/login",
+        "title": "Sign in · Tallyboard",
+        "heading": "Sign in",
+        "textLength": 66,
+        "ctas": [
+          "Open report"
+        ],
+        "errors": [],
+        "brokenAssets": [],
+        "finding": "renders"
+      },
+      {
+        "route": "/settings",
+        "status": 200,
+        "final": "http://localhost:53976/settings",
+        "title": "Settings · Tallyboard",
+        "heading": "Settings",
+        "textLength": 88,
+        "ctas": [
+          "Open report"
+        ],
+        "errors": [],
+        "brokenAssets": [],
+        "finding": "renders"
+      }
+    ]
+  },
+  "mobile": {
+    "status": "not-applicable",
+    "stage": null,
+    "limitations": []
+  },
+  "screenshots": [
+    {
+      "id": "web-home",
+      "path": "assets/captured/web/home-desktop.png",
+      "product": "Tallyboard",
+      "platform": "web",
+      "screen": "Home · Tallyboard",
+      "route": "/",
+      "capturedAt": "2026-10-21T19:10:28Z",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 47748,
+      "source": "captured",
+      "genuine": true,
+      "feature": "Where did this month go?",
+      "state": "renders",
+      "limitations": [],
+      "approved": true,
+      "selected": true,
+      "reason": "selected: a primary screen",
+      "score": 4.0,
+      "detail": 0.00843
+    },
+    {
+      "id": "web-reports",
+      "path": "assets/captured/web/reports-desktop.png",
+      "product": "Tallyboard",
+      "platform": "web",
+      "screen": "October report · Tallyboard",
+      "route": "/reports",
+      "capturedAt": "2026-10-21T19:10:31Z",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 38293,
+      "source": "captured",
+      "genuine": true,
+      "feature": "$2,418.60 this month",
+      "state": "renders",
+      "limitations": [],
+      "approved": true,
+      "selected": true,
+      "reason": "selected: useful screen",
+      "score": 1.0,
+      "detail": 0.0105
+    },
+    {
+      "id": "web-login",
+      "path": "assets/captured/web/login-desktop.png",
+      "product": "Tallyboard",
+      "platform": "web",
+      "screen": "Sign in · Tallyboard",
+      "route": "/login",
+      "capturedAt": "2026-10-21T19:10:33Z",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 20775,
+      "source": "captured",
+      "genuine": true,
+      "feature": "Sign in",
+      "state": "renders",
+      "limitations": [],
+      "approved": false,
+      "selected": false,
+      "reason": "an account / auth / legal screen",
+      "score": -2.0,
+      "detail": 0.00292
+    },
+    {
+      "id": "web-settings",
+      "path": "assets/captured/web/settings-desktop.png",
+      "product": "Tallyboard",
+      "platform": "web",
+      "screen": "Settings · Tallyboard",
+      "route": "/settings",
+      "capturedAt": "2026-10-21T19:10:35Z",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 25513,
+      "source": "captured",
+      "genuine": true,
+      "feature": "Settings",
+      "state": "renders",
+      "limitations": [],
+      "approved": false,
+      "selected": false,
+      "reason": "an account / auth / legal screen; may show account data",
+      "score": -5.0,
+      "detail": 0.00321,
+      "sensitive": "review: may show personal or account data"
+    },
+    {
+      "id": "supplied-dashboard",
+      "path": "assets/supplied/dashboard.png",
+      "product": "Tallyboard",
+      "platform": "unknown",
+      "screen": "dashboard",
+      "route": null,
+      "capturedAt": "2026-10-21T18:36:09Z",
+      "width": 320,
+      "height": 200,
+      "bytes": 672,
+      "source": "supplied",
+      "genuine": true,
+      "feature": null,
+      "state": null,
+      "limitations": [
+        "supplied, not captured from the running product here"
+      ],
+      "approved": false,
+      "selected": false,
+      "reason": "a primary screen; too small to read in the film (320 px wide)",
+      "score": -1.0,
+      "detail": 0.0018
+    },
+    {
+      "id": "supplied-report",
+      "path": "assets/supplied/report.png",
+      "product": "Tallyboard",
+      "platform": "unknown",
+      "screen": "report",
+      "route": null,
+      "capturedAt": "2026-10-21T18:36:09Z",
+      "width": 320,
+      "height": 200,
+      "bytes": 668,
+      "source": "supplied",
+      "genuine": true,
+      "feature": null,
+      "state": null,
+      "limitations": [
+        "supplied, not captured from the running product here"
+      ],
+      "approved": false,
+      "selected": false,
+      "reason": "a primary screen; too small to read in the film (320 px wide)",
+      "score": -1.0,
+      "detail": 0.0018
+    }
+  ],
+  "rejected": []
+}

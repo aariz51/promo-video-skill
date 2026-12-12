@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "product": "promo-video",
+  "source": "framework",
+  "seed": 11,
+  "style": { "preset": "midnight", "accent": "#FFB547" },
+  "narration": { "enabled": true },
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "hook",
+      "duration": 8,
+      "source": "framework §4 beat 1",
+      "purpose": "visual mystery: real names from a repository orbit a point of light, freeze, one line",
+      "props": {
+        "line": "Somewhere in this code is a film.",
+        "accent": ["film"],
+        "freezeAt": 4.4,
+        "fragments": ["README.md", "package.json", "SKILL.md", "src/scenes", "Screen.tsx", "tests/", "npm run dev", "LICENSE", "docs/", "fonts/", "Remotion", "React"]
+      },
+      "narration": { "text": "The story is already in your code.", "offset": 5.4 }
+    },
+    {
+      "id": "title",
+      "kind": "title",
+      "duration": 5,
+      "source": "framework §4 beat 2",
+      "claims": ["C1"],
+      "purpose": "the name lands in silence",
+      "transition": { "type": "light", "duration": 0.8 },
+      "props": {
+        "name": "promo-video",
+        "tagline": "Type /promo-video. Your repository becomes a launch film."
+      }
+    },
+    {
+      "id": "shape",
+      "kind": "statement",
+      "duration": 6,
+      "source": "framework §4 beat 3",
+      "claims": ["C1"],
+      "purpose": "the shape of the product is its interface: one question, everything else read from the repo",
+      "props": {
+        "eyebrow": "All it asks",
+        "text": "One question.",
+        "accent": ["One"],
+        "size": "xl",
+        "small": "“Do you have a YouTube video you want to use as visual inspiration?”"
+      },
+      "narration": { "text": "It asks one thing. The rest, it reads.", "offset": 1.4 }
+    },
+    {
+      "id": "scan",
+      "kind": "terminal",
+      "duration": 9,
+      "source": "framework §4 beat 4 · §6",
+      "claims": ["C2", "C13"],
+      "purpose": "proof: the real scan of this repository, secrets left unread",
+      "transition": { "type": "push", "duration": 0.6 },
+      "props": {
+        "title": "Promo-Video",
+        "lines": [
+          { "type": "cmd", "text": "promo scan" },
+          { "type": "out", "text": "Type: agent-skill · frameworks: React, Remotion" },
+          { "type": "out", "text": "Routes: 0 · screens: 1 · skills: 1 · tests: 2" },
+          { "type": "out", "text": "Launch: npm run dev http://localhost:3000" },
+          { "type": "dim", "text": "Not read (secret-like names): 1 file(s)" },
+          { "type": "ok", "text": "Wrote product-scan.json" }
+        ],
+        "caption": "Evidence first. Secrets never."
+      },
+      "narration": { "text": "It reads only what the code can prove.", "offset": 5.0 }
+    },
+    {
+      "id": "pipeline",
+      "kind": "flow",
+      "duration": 10,
+      "source": "framework §4 beat 5 · §6",
+      "claims": ["C3", "C10", "C13"],
+      "purpose": "hero demonstration, part one: input, process, result",
+      "transition": { "type": "push", "duration": 0.6 },
+      "props": {
+        "title": "Code in. Film out.",
+        "steps": [
+          { "label": "Repository", "kind": "input", "lines": ["257 files scanned", "secrets skipped"] },
+          { "label": "Product brief", "lines": ["every claim cites", "a file that exists"] },
+          { "label": "Timeline", "lines": ["13 scene primitives", "one shared clock"] },
+          { "label": "Film", "kind": "result", "lines": ["render → QA"] }
+        ]
+      },
+      "narration": { "text": "Code in. A brief, a timeline, and a film out.", "offset": 4.6 }
+    },
+    {
+      "id": "result",
+      "kind": "screen",
+      "duration": 11,
+      "source": "framework §4 beat 5",
+      "claims": ["C12"],
+      "purpose": "hero demonstration, part two: the real result, a film this skill made about itself, playing",
+      "transition": { "type": "zoom", "duration": 0.6 },
+      "props": {
+        "media": "films/inspired-open.mp4",
+        "device": "desktop",
+        "camera": "hold",
+        "focus": { "x": 0.5, "y": 0.5 },
+        "caption": "A film it made from this repository."
+      },
+      "narration": { "text": "This film was made by the skill, about itself.", "offset": 6.2 }
+    },
+    {
+      "id": "range",
+      "kind": "montage",
+      "duration": 8,
+      "source": "framework §4 beat 6",
+      "claims": ["C5", "C12"],
+      "purpose": "second domain: same repository, two creative sources, two different films",
+      "transition": { "type": "fade", "duration": 0.5 },
+      "props": {
+        "title": "Same code. Two sources. Two films.",
+        "layout": "grid",
+        "items": [
+          { "media": "films/framework-6.0.jpg", "label": "framework" },
+          { "media": "films/framework-40.jpg", "label": "framework" },
+          { "media": "films/framework-88.jpg", "label": "framework" },
+          { "media": "films/inspired-22.jpg", "label": "inspiration" },
+          { "media": "films/inspired-45.jpg", "label": "inspiration" },
+          { "media": "films/inspired-62.jpg", "label": "inspiration" }
+        ]
+      },
+      "narration": { "text": "Give it a film you admire. It borrows the grammar, never the footage.", "offset": 1.2 }
+    },
+    {
+      "id": "refuse",
+      "kind": "terminal",
+      "duration": 8,
+      "source": "framework §4 beat 7",
+      "claims": ["C4"],
+      "purpose": "unexpected capability: it refuses an unsourced number",
+      "transition": { "type": "wipe", "duration": 0.5 },
+      "props": {
+        "title": "Promo-Video",
+        "lines": [
+          { "type": "dim", "text": "# timeline.json: \"Renders in 3 minutes.\"" },
+          { "type": "cmd", "text": "promo check timeline" },
+          { "type": "out", "text": "[error] scene 'refuse': shows or says a number" },
+          { "type": "out", "text": "        without citing a claim id (numbers need sources)" },
+          { "type": "out", "text": "1 error(s). Fix them and re-run." }
+        ],
+        "caption": "No source, no number."
+      },
+      "narration": { "text": "No source, no number.", "offset": 5.6 }
+    },
+    {
+      "id": "formats",
+      "kind": "montage",
+      "duration": 7,
+      "source": "framework §4 beat 12 · §3",
+      "claims": ["C7"],
+      "purpose": "one timeline, three formats: real stills of one scene",
+      "transition": { "type": "cut", "duration": 0.1 },
+      "props": {
+        "title": "One timeline. Every format.",
+        "layout": "row",
+        "items": [
+          { "media": "formats/pipeline-16x9.png", "label": "16:9 · 1920 × 1080" },
+          { "media": "formats/pipeline-9x16.png", "label": "9:16" },
+          { "media": "formats/pipeline-1x1.png", "label": "1:1" }
+        ]
+      }
+    },
+    {
+      "id": "silence",
+      "kind": "statement",
+      "duration": 7,
+      "source": "framework §10 · §4 beat 12",
+      "claims": ["C8"],
+      "purpose": "trust: no background music, and how QA proves it",
+      "transition": { "type": "light", "duration": 0.8 },
+      "props": {
+        "eyebrow": "Sound",
+        "text": "No background music.",
+        "accent": ["No"],
+        "size": "xl",
+        "small": "Effects tied to the picture, and a voice. Between them, QA requires the mix below −45 dBFS."
+      }
+    },
+    {
+      "id": "lockup",
+      "kind": "lockup",
+      "duration": 8,
+      "source": "framework §4 beat 13",
+      "claims": ["C14"],
+      "purpose": "the light returns; the name; the three ideas; the command",
+      "props": {
+        "name": "promo-video",
+        "line": "Read. Direct. Prove.",
+        "cta": "/promo-video",
+        "small": "Open source · MIT"
+      },
+      "narration": { "text": "Point it at your repository.", "offset": 3.2 }
+    }
+  ]
+}

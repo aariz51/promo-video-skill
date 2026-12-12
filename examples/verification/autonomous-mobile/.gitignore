@@ -1,0 +1,16 @@
+# regenerable pipeline output
+build/
+out/
+deliver/
+qa/frames/
+qa/stills/
+inspiration/watch/
+# measured evidence of a third-party video: regenerate with `promo watch`
+reference/frames/
+reference/sheets/
+# screens of the product (may show test data): keep out of git unless you mean to share them
+assets/captured/
+assets/supplied/
+# third-party transcript and local paths: regenerate with `promo watch`
+inspiration/evidence.json
+inspiration/watch-report.md

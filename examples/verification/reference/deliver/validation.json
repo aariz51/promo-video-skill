@@ -1,0 +1,184 @@
+{
+  "result": "PASS",
+  "product": "Tallyboard",
+  "source": "reference",
+  "reference": [
+    {
+      "reference": "T01",
+      "measured": "dissolve",
+      "scene": "s02",
+      "planned": "fade",
+      "observed": "dissolve",
+      "deviation": null,
+      "ok": true
+    },
+    {
+      "reference": "T02",
+      "measured": "wipe-left",
+      "scene": "s03",
+      "planned": "wipe",
+      "observed": "wipe-left",
+      "deviation": null,
+      "ok": true
+    },
+    {
+      "reference": "T03",
+      "measured": "dip-black",
+      "scene": "s04",
+      "planned": "dip",
+      "observed": "dip-black",
+      "deviation": null,
+      "ok": true
+    }
+  ],
+  "audioPolicy": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "duration": 10.0,
+  "fps": 30,
+  "scenes": 4,
+  "checks": [
+    {
+      "id": "render",
+      "verifies": "every requested file exists and is non-empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "encoding",
+      "verifies": "resolution, frame rate, duration, decode, black and frozen stretches, audio stream per mode",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "timeline",
+      "verifies": "scene timing adds up; no scene under 0.5 s",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "motion",
+      "verifies": "every scene animates between its start, middle and end, and none is empty",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "transitions",
+      "verifies": "each planned transition is measured in the file where the plan puts it",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "reference",
+      "verifies": "Mode B: every measured reference transition is visible in the film",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "narration",
+      "verifies": "voice lines match the plan and the audio mode, sit in their scenes, never overlap",
+      "status": "PASS",
+      "messages": []
+    },
+    {
+      "id": "audio",
+      "verifies": "mix sources match the audio mode; no music; silence between cues",
+      "status": "PASS",
+      "messages": []
+    }
+  ],
+  "videos": {
+    "16:9": {
+      "file": "out/promo-16x9.mp4",
+      "bytes": 2941958,
+      "width": 1920,
+      "height": 1080,
+      "codec": "h264",
+      "fps": 30.0,
+      "duration": 10.048,
+      "audio": {
+        "codec": "aac",
+        "channels": 2
+      },
+      "meanVolume": -25.9,
+      "motion": [
+        {
+          "scene": "s01",
+          "change": 0.0094,
+          "detail": 0.00744,
+          "frames": [
+            0.07,
+            1.2,
+            2.3
+          ]
+        },
+        {
+          "scene": "s02",
+          "change": 0.0169,
+          "detail": 0.00917,
+          "frames": [
+            3.07,
+            3.6,
+            4.7
+          ]
+        },
+        {
+          "scene": "s03",
+          "change": 0.0177,
+          "detail": 0.01175,
+          "frames": [
+            5.47,
+            5.9,
+            6.9
+          ]
+        },
+        {
+          "scene": "s04",
+          "change": 0.0287,
+          "detail": 0.00654,
+          "frames": [
+            7.87,
+            8.5,
+            9.9
+          ]
+        }
+      ],
+      "transitions": [
+        {
+          "scene": "s02",
+          "planned": "fade",
+          "at": 2.4,
+          "observed": "dissolve",
+          "ok": true
+        },
+        {
+          "scene": "s03",
+          "planned": "wipe left",
+          "at": 4.8,
+          "observed": "wipe-left",
+          "ok": true
+        },
+        {
+          "scene": "s04",
+          "planned": "dip black",
+          "at": 7.0,
+          "observed": "dip-black",
+          "ok": true
+        }
+      ],
+      "stills": [
+        "qa/frames/16x9/01-s01-a.jpg",
+        "qa/frames/16x9/01-s01-b.jpg",
+        "qa/frames/16x9/02-s02-a.jpg",
+        "qa/frames/16x9/02-s02-b.jpg",
+        "qa/frames/16x9/03-s03-a.jpg",
+        "qa/frames/16x9/03-s03-b.jpg",
+        "qa/frames/16x9/04-s04-a.jpg",
+        "qa/frames/16x9/04-s04-b.jpg"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "product": {
+    "root": "../tallyboard",
+    "name": "Tallyboard"
+  },
+  "decided": [
+    "product",
+    "reference",
+    "audio",
+    "provider",
+    "formats",
+    "runtime"
+  ],
+  "reference": {
+    "kind": "none",
+    "source": null
+  },
+  "inspiration": {
+    "url": null
+  },
+  "audio": {
+    "voiceover": true,
+    "soundEffects": true,
+    "music": false
+  },
+  "voice": {
+    "provider": "say"
+  },
+  "format": {
+    "aspects": [
+      "16:9",
+      "store-portrait"
+    ]
+  },
+  "duration": {
+    "min": 10,
+    "max": 20
+  }
+}

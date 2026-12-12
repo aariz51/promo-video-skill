@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "stage": "PRODUCT_THEME_DISCOVERY",
+  "completedAt": "2026-10-21T19:13:35Z",
+  "product": "Tallyboard",
+  "web": {
+    "status": "not-applicable",
+    "stage": null,
+    "limitations": []
+  },
+  "mobile": {
+    "status": "captured",
+    "stage": null,
+    "limitations": [],
+    "launch": {
+      "build": "flutter build ios --simulator --debug",
+      "note": "Flutter writes its build output to the product's build/ folder (generated, not source)",
+      "bundleId": "com.example.tallyboard"
+    },
+    "device": {
+      "id": "9E035B53-1DC7-45FE-AB3A-8ACA86310E74",
+      "name": "PromoVideo Capture",
+      "platform": "ios",
+      "kind": "simulator",
+      "createdByPromo": true
+    },
+    "platform": "flutter",
+    "devicesSeen": [
+      "Carezaar Final October18 Modern QA (Shutdown)",
+      "Carezaar Oct18 Native Lifecycle Modern (Shutdown)",
+      "iPhone 17 Pro Max (Shutdown)",
+      "Passwise 17 Pro Max (Shutdown)",
+      "CaptionLab iPhone 17 (Shutdown)",
+      "SiteVoice QA Safari (Shutdown)",
+      "Nouri iPhone 15 (Shutdown)",
+      "Opaline QA iPhone 15 (Shutdown)",
+      "ACS iPhone 14 (Shutdown)",
+      "Carezaar October13 Small QA (Shutdown)"
+    ],
+    "screens": [
+      {
+        "screen": "launch",
+        "route": "/",
+        "finding": "renders"
+      },
+      {
+        "screen": "/history",
+        "route": "/history",
+        "finding": "renders (reached by launch argument --route)"
+      },
+      {
+        "screen": "/result",
+        "route": "/result",
+        "finding": "renders (reached by launch argument --route)"
+      }
+    ]
+  },
+  "screenshots": [
+    {
+      "id": "ios-launch",
+      "path": "assets/captured/mobile/ios-launch.png",
+      "product": "Tallyboard",
+      "platform": "ios",
+      "screen": "launch",
+      "route": "/",
+      "capturedAt": "2026-10-21T19:13:17Z",
+      "width": 1206,
+      "height": 2622,
+      "bytes": 139767,
+      "source": "captured",
+      "genuine": true,
+      "feature": "launch screen",
+      "state": "renders",
+      "limitations": [],
+      "approved": true,
+      "selected": true,
+      "reason": "selected: useful screen",
+      "score": 2.0,
+      "detail": 0.02499
+    },
+    {
+      "id": "ios-history",
+      "path": "assets/captured/mobile/ios-history.png",
+      "product": "Tallyboard",
+      "platform": "ios",
+      "screen": "history",
+      "route": "/history",
+      "capturedAt": "2026-10-21T19:13:24Z",
+      "width": 1206,
+      "height": 2622,
+      "bytes": 121250,
+      "source": "captured",
+      "genuine": true,
+      "feature": "history screen",
+      "state": "renders",
+      "limitations": [],
+      "approved": true,
+      "selected": true,
+      "reason": "selected: a feature screen",
+      "score": 2.0,
+      "detail": 0.01883
+    },
+    {
+      "id": "ios-result",
+      "path": "assets/captured/mobile/ios-result.png",
+      "product": "Tallyboard",
+      "platform": "ios",
+      "screen": "result",
+      "route": "/result",
+      "capturedAt": "2026-10-21T19:13:31Z",
+      "width": 1206,
+      "height": 2622,
+      "bytes": 133005,
+      "source": "captured",
+      "genuine": true,
+      "feature": "result screen",
+      "state": "renders",
+      "limitations": [],
+      "approved": true,
+      "selected": true,
+      "reason": "selected: a primary screen",
+      "score": 3.0,
+      "detail": 0.02284
+    }
+  ],
+  "rejected": []
+}

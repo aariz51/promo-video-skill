@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "product": "Tallyboard",
+  "source": "framework",
+  "seed": 3,
+  "style": {},
+  "narration": {
+    "enabled": true
+  },
+  "scenes": [
+    {
+      "id": "open",
+      "kind": "statement",
+      "duration": 2.5,
+      "purpose": "the question before the name",
+      "props": {
+        "text": "Where did this month go?",
+        "eyebrow": "Every receipt, somewhere"
+      },
+      "narration": {
+        "text": "Every month ends the same way.",
+        "offset": 0.3
+      }
+    },
+    {
+      "id": "title",
+      "kind": "title",
+      "duration": 2.5,
+      "purpose": "the name lands",
+      "transition": {
+        "type": "fade",
+        "duration": 0.5
+      },
+      "props": {
+        "name": "Tallyboard",
+        "tagline": "Receipts in. A finished report out."
+      }
+    },
+    {
+      "id": "screen",
+      "kind": "screen",
+      "duration": 3.5,
+      "purpose": "the real report view",
+      "claims": [
+        "C2"
+      ],
+      "transition": {
+        "type": "push",
+        "duration": 0.5,
+        "direction": "left"
+      },
+      "props": {
+        "media": "shot:ios-result",
+        "device": "phone",
+        "camera": "push",
+        "callouts": [
+          {
+            "x": 0.216,
+            "y": 0.49,
+            "label": "Export CSV"
+          }
+        ],
+        "focus": {
+          "x": 0.3,
+          "y": 0.45
+        }
+      },
+      "narration": "The month exports as a spreadsheet."
+    },
+    {
+      "id": "flow",
+      "kind": "flow",
+      "duration": 3.5,
+      "purpose": "receipts to report",
+      "claims": [
+        "C1"
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration": 0.6,
+        "direction": "right"
+      },
+      "props": {
+        "title": "From receipts to a report",
+        "steps": [
+          {
+            "label": "Drop receipts"
+          },
+          {
+            "label": "Grouped by category"
+          },
+          {
+            "label": "Monthly report"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lockup",
+      "kind": "lockup",
+      "duration": 3.5,
+      "purpose": "close on the name",
+      "transition": {
+        "type": "dip",
+        "duration": 0.8,
+        "color": "black"
+      },
+      "props": {
+        "name": "Tallyboard",
+        "line": "Drop. Group. Export."
+      },
+      "narration": "Tallyboard. The month, sorted."
+    }
+  ]
+}

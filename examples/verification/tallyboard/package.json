@@ -1,0 +1,15 @@
+{
+  "name": "tallyboard",
+  "version": "1.2.0",
+  "description": "Turns receipts into a categorised monthly expense report.",
+  "scripts": {
+    "dev": "node server.js --port 53976",
+    "build": "next build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "next": "15.0.0",
+    "react": "19.0.0",
+    "tailwindcss": "4.0.0"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "source": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4",
+  "canonical": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4",
+  "kind": "file",
+  "videoId": null,
+  "videoFile": "/Users/aarizazizrasheed/Promo-Video-/examples/verification/reference.mp4",
+  "watch": {
+    "used": true,
+    "note": "watch skill frame extraction failed on this ffmpeg (scene extraction failed); transcript from watch, frames measured by promo"
+  },
+  "title": "reference.mp4",
+  "duration": 10.0,
+  "resolution": "320x180",
+  "frames": [],
+  "transcript": {
+    "available": false,
+    "source": "none available",
+    "lines": []
+  },
+  "pacing": {
+    "duration": 10.0,
+    "cuts": [],
+    "cutCount": 0,
+    "shotCount": 1,
+    "averageShot": 10.0,
+    "shortestShot": 10.0,
+    "longestShot": 10.0,
+    "quarters": [
+      {
+        "from": 0.0,
+        "to": 2.5,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      },
+      {
+        "from": 2.5,
+        "to": 5.0,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      },
+      {
+        "from": 5.0,
+        "to": 7.5,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      },
+      {
+        "from": 7.5,
+        "to": 10.0,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      }
+    ]
+  },
+  "breakdown": "reference/breakdown.json",
+  "report": "inspiration/watch-report.md"
+}

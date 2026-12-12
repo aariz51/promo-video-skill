@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "product": "Tallyboard",
+  "source": "reference",
+  "seed": 1,
+  "style": {
+    "preset": "paper",
+    "accent": "#1F8A70",
+    "ground": "#F7F5F0",
+    "ink": "#111418"
+  },
+  "reference": {
+    "breakdown": "reference/breakdown.json",
+    "fingerprint": "161559ee3119132945a4d118",
+    "runtime": 10.0,
+    "scale": 1.0,
+    "dropped": [],
+    "deviations": []
+  },
+  "narration": {
+    "enabled": true
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "ref": "S01",
+      "kind": "statement",
+      "duration": 2.4,
+      "purpose": "beat 1, following reference S01",
+      "source": "reference S01 0:00.0–0:02.4",
+      "props": {
+        "text": "Where did this month go?",
+        "eyebrow": "Every receipt, somewhere"
+      },
+      "refMotion": {
+        "camera": "static hold",
+        "energy": 0.0,
+        "colour": "#091A3D"
+      }
+    },
+    {
+      "id": "s02",
+      "ref": "S02",
+      "kind": "screen",
+      "duration": 2.4,
+      "purpose": "beat 2, following reference S02",
+      "source": "reference S02 0:03.0–0:04.8",
+      "props": {
+        "media": "shot:web-home",
+        "device": "browser",
+        "camera": "push"
+      },
+      "refMotion": {
+        "camera": "static hold",
+        "energy": 0.0,
+        "colour": "#E47D20"
+      },
+      "suggest": {
+        "kind": "screen",
+        "media": "shot:web-home",
+        "why": "a real product screen where the reference shows its subject"
+      },
+      "transition": {
+        "type": "fade",
+        "duration": 0.6,
+        "easing": "linear"
+      }
+    },
+    {
+      "id": "s03",
+      "ref": "S03",
+      "kind": "screen",
+      "duration": 2.2,
+      "purpose": "beat 3, following reference S03",
+      "source": "reference S03 0:05.4–0:07.0",
+      "props": {
+        "media": "shot:web-reports",
+        "device": "browser",
+        "camera": "push"
+      },
+      "refMotion": {
+        "camera": "static hold",
+        "energy": 0.0,
+        "colour": "#1B8346"
+      },
+      "suggest": {
+        "kind": "screen",
+        "media": "shot:web-reports",
+        "why": "a real product screen where the reference shows its subject"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.6,
+        "direction": "left",
+        "sweep": false,
+        "easing": "linear"
+      },
+      "claims": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "s04",
+      "ref": "S04",
+      "kind": "lockup",
+      "duration": 3.0,
+      "purpose": "beat 4, following reference S04",
+      "source": "reference S04 0:07.8–0:10.0",
+      "props": {
+        "name": "Tallyboard",
+        "line": "Drop. Group. Export."
+      },
+      "refMotion": {
+        "camera": "static hold",
+        "energy": 0.0,
+        "colour": "#AEAEAE"
+      },
+      "transition": {
+        "type": "dip",
+        "duration": 0.8,
+        "color": "black"
+      }
+    }
+  ]
+}

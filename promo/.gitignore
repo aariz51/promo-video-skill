@@ -1,0 +1,9 @@
+# regenerable pipeline output
+build/
+out/
+qa/frames/
+qa/stills/
+inspiration/watch/
+# third-party transcript and local paths: regenerate with `promo watch`
+inspiration/evidence.json
+inspiration/watch-report.md

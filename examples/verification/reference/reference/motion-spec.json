@@ -1,0 +1,69 @@
+{
+  "measured": true,
+  "duration": 10.0,
+  "sceneCount": 4,
+  "averageScene": 2.0,
+  "sceneDurations": {
+    "min": 1.6,
+    "p25": 1.65,
+    "median": 2.0,
+    "p75": 2.35,
+    "max": 2.4
+  },
+  "boundariesPerMinute": 18.0,
+  "byQuarter": [
+    {
+      "from": 0.0,
+      "to": 2.5,
+      "boundaries": 1,
+      "perMinute": 24.0
+    },
+    {
+      "from": 2.5,
+      "to": 5.0,
+      "boundaries": 1,
+      "perMinute": 24.0
+    },
+    {
+      "from": 5.0,
+      "to": 7.5,
+      "boundaries": 1,
+      "perMinute": 24.0
+    },
+    {
+      "from": 7.5,
+      "to": 10.0,
+      "boundaries": 0,
+      "perMinute": 0.0
+    }
+  ],
+  "beatIntervals": [
+    3.0,
+    2.4,
+    2.4
+  ],
+  "transitionVocabulary": {
+    "dissolve": 1,
+    "wipe-left": 1,
+    "dip-black": 1
+  },
+  "hardCutShare": 0.0,
+  "gradualTransitionSeconds": 0.667,
+  "cameraVocabulary": {
+    "static hold": 4
+  },
+  "motionEnergy": {
+    "mean": 0.0,
+    "max": 0.0
+  },
+  "opening": {
+    "type": "fade-in",
+    "from": "black",
+    "start": 0.0,
+    "end": 0.52
+  },
+  "closing": {
+    "type": "ends on picture",
+    "lastScene": 2.2
+  }
+}

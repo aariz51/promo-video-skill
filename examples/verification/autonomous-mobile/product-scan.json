@@ -1,0 +1,258 @@
+{
+  "root": "../tallyboard-app",
+  "fileCount": 55,
+  "projectType": "mobile-app",
+  "frameworks": [
+    "Flutter"
+  ],
+  "languages": {
+    ".swift": 3,
+    ".md": 2,
+    ".yaml": 2,
+    ".json": 2,
+    ".dart": 2,
+    ".py": 1
+  },
+  "manifests": {
+    "pubspec.yaml": {
+      "type": "flutter",
+      "name": "tallyboard",
+      "description": "A new Flutter project."
+    }
+  },
+  "readme": {
+    "path": "README.md",
+    "title": "Tallyboard",
+    "intro": "Tallyboard turns receipts into a monthly expense report.",
+    "headings": [
+      "Tallyboard"
+    ],
+    "codeCommands": []
+  },
+  "docs": [],
+  "skills": [],
+  "routes": [],
+  "screens": [],
+  "launch": {
+    "command": "flutter run -d chrome",
+    "cwd": ".",
+    "url": null,
+    "source": "pubspec.yaml"
+  },
+  "assets": {
+    "logos": [
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 10932,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+        "size": [
+          20,
+          20
+        ],
+        "bytes": 295,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png",
+        "size": [
+          40,
+          40
+        ],
+        "bytes": 406,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png",
+        "size": [
+          60,
+          60
+        ],
+        "bytes": 450,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png",
+        "size": [
+          29,
+          29
+        ],
+        "bytes": 282,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png",
+        "size": [
+          58,
+          58
+        ],
+        "bytes": 462,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png",
+        "size": [
+          87,
+          87
+        ],
+        "bytes": 704,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png",
+        "size": [
+          40,
+          40
+        ],
+        "bytes": 406,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png",
+        "size": [
+          80,
+          80
+        ],
+        "bytes": 586,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png",
+        "size": [
+          120,
+          120
+        ],
+        "bytes": 862,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png",
+        "size": [
+          120,
+          120
+        ],
+        "bytes": 862,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+        "size": [
+          180,
+          180
+        ],
+        "bytes": 1674,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png",
+        "size": [
+          76,
+          76
+        ],
+        "bytes": 762,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png",
+        "size": [
+          152,
+          152
+        ],
+        "bytes": 1226,
+        "role": "logo"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png",
+        "size": [
+          167,
+          167
+        ],
+        "bytes": 1418,
+        "role": "logo"
+      }
+    ],
+    "screenshots": [],
+    "images": [
+      {
+        "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+        "size": [
+          1,
+          1
+        ],
+        "bytes": 68,
+        "role": "image"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+        "size": [
+          1,
+          1
+        ],
+        "bytes": 68,
+        "role": "image"
+      },
+      {
+        "path": "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png",
+        "size": [
+          1,
+          1
+        ],
+        "bytes": 68,
+        "role": "image"
+      }
+    ],
+    "videos": [],
+    "fonts": []
+  },
+  "brand": {
+    "colors": [
+      {
+        "value": "#1f8a70",
+        "count": 1,
+        "source": "lib/main.dart"
+      },
+      {
+        "value": "#f7f5f0",
+        "count": 1,
+        "source": "lib/main.dart"
+      },
+      {
+        "value": "#111418",
+        "count": 1,
+        "source": "lib/main.dart"
+      },
+      {
+        "value": "#ffffff",
+        "count": 1,
+        "source": "lib/main.dart"
+      },
+      {
+        "value": "#3fbf9b",
+        "count": 1,
+        "source": "lib/main.dart"
+      },
+      {
+        "value": "#0f1412",
+        "count": 1,
+        "source": "lib/main.dart"
+      }
+    ],
+    "cssVariables": [],
+    "fontFamilies": []
+  },
+  "tests": {
+    "count": 1,
+    "sample": [
+      "test/widget_test.dart"
+    ]
+  },
+  "envVariables": [],
+  "existingVideoCode": [],
+  "skippedForSecurity": []
+}

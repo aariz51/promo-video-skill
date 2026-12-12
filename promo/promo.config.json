@@ -1,0 +1,8 @@
+{
+  "product": {
+    "root": "..",
+    "name": "promo-video"
+  },
+  "style": { "preset": "midnight", "accent": "#FFB547" },
+  "voice": { "provider": "auto", "direction": "Calm, low, unhurried; a senior engineer describing a tool they trust." }
+}

@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "original": {
+    "modes": {
+      "light": {
+        "primary": {
+          "value": "#1F8A70",
+          "source": "styles/globals.css:3",
+          "token": "--brand",
+          "verified": true
+        },
+        "text": {
+          "value": "#111418",
+          "source": "styles/globals.css:3",
+          "token": "--ink",
+          "verified": true
+        },
+        "background": {
+          "value": "#F7F5F0",
+          "source": "styles/globals.css:3",
+          "token": "--paper",
+          "verified": true
+        },
+        "accent": {
+          "value": "#F2A541",
+          "source": "styles/globals.css:5",
+          "token": "--accent",
+          "verified": true
+        },
+        "surface": {
+          "value": "#FFFFFF",
+          "source": "styles/globals.css:5",
+          "token": "--card",
+          "verified": true
+        },
+        "border": {
+          "value": "#E3DFD6",
+          "source": "styles/globals.css:5",
+          "token": "--border",
+          "verified": true
+        },
+        "error": {
+          "value": "#D64545",
+          "source": "styles/globals.css:5",
+          "token": "--destructive",
+          "verified": true
+        },
+        "success": {
+          "value": "#2E9E5B",
+          "source": "styles/globals.css:5",
+          "token": "--success",
+          "verified": true
+        }
+      },
+      "dark": {
+        "background": {
+          "value": "#0F1412",
+          "source": "styles/globals.css:8",
+          "token": "--background",
+          "verified": true
+        },
+        "text": {
+          "value": "#EEF3F1",
+          "source": "styles/globals.css:8",
+          "token": "--foreground",
+          "verified": true
+        },
+        "primary": {
+          "value": "#3FBF9B",
+          "source": "styles/globals.css:8",
+          "token": "--primary",
+          "verified": true
+        },
+        "surface": {
+          "value": "#18201D",
+          "source": "styles/globals.css:8",
+          "token": "--card",
+          "verified": true
+        },
+        "border": {
+          "value": "#26302C",
+          "source": "styles/globals.css:8",
+          "token": "--border",
+          "verified": true
+        }
+      }
+    },
+    "defaultMode": "light",
+    "hasDarkMode": true,
+    "sampled": {
+      "dominant": "#F4F4F4",
+      "vivid": "#1C8C74",
+      "screens": 2
+    },
+    "corroboration": [
+      {
+        "role": "background",
+        "token": "#F7F5F0",
+        "sampled": "#F4F4F4",
+        "agrees": true,
+        "distance": 0.012
+      },
+      {
+        "role": "primary",
+        "token": "#1F8A70",
+        "sampled": "#1C8C74",
+        "agrees": true,
+        "distance": 0.012
+      }
+    ],
+    "tokens": 17,
+    "gradients": 0,
+    "unknown": [],
+    "classification": [
+      {
+        "label": "modern SaaS",
+        "evidence": "a semantic token set (background / foreground / primary / card / border)"
+      },
+      {
+        "label": "soft and approachable",
+        "evidence": "light ground #F7F5F0, 14px corners (styles/globals.css:6)"
+      }
+    ]
+  },
+  "typography": {
+    "families": [
+      {
+        "family": "Inter",
+        "uses": 4,
+        "source": "styles/globals.css:1",
+        "file": "public/fonts/Inter.ttf"
+      }
+    ],
+    "fontFiles": [
+      "public/fonts/Inter.ttf"
+    ],
+    "faces": [
+      {
+        "family": "Inter",
+        "url": "/fonts/Inter.ttf",
+        "source": "styles/globals.css:1"
+      }
+    ]
+  },
+  "ui": {
+    "radius": "14px",
+    "radii": {
+      "14px": 1,
+      "7px": 1
+    },
+    "counts": {
+      "shadow": 1,
+      "uppercase": 1,
+      "tracking": 3,
+      "border": 2
+    },
+    "tailwindClasses": {},
+    "iconLibraries": [],
+    "motionLibraries": [],
+    "uiKits": [],
+    "evidence": {
+      "radius": "styles/globals.css:6",
+      "shadow": "styles/globals.css",
+      "uppercase": "styles/globals.css",
+      "tracking": "styles/globals.css",
+      "border": "styles/globals.css"
+    }
+  },
+  "promo": {
+    "mode": "light",
+    "preset": "paper",
+    "dark": false,
+    "ground": "#F7F5F0",
+    "ground2": "#FFFFFF",
+    "ink": "#111418",
+    "inkSoft": "#727273",
+    "line": "#E3DFD6",
+    "accent": "#1F8A70",
+    "fontHead": "Inter",
+    "fontFile": "public/fonts/Inter.ttf",
+    "allowed": [
+      "soft light pools in the accent",
+      "depth and parallax",
+      "subtle grain and vignette"
+    ],
+    "notes": []
+  },
+  "motion": {
+    "source": "reference/motion-spec.json",
+    "fingerprint": "161559ee3119132945a4d118",
+    "transitions": {
+      "dissolve": 1,
+      "wipe-left": 1,
+      "dip-black": 1
+    },
+    "averageScene": 2.0
+  },
+  "tokenList": [
+    {
+      "name": "--brand",
+      "value": "#1F8A70",
+      "raw": "#1F8A70",
+      "mode": "light",
+      "source": "styles/globals.css:3",
+      "kind": "css-var",
+      "role": "primary"
+    },
+    {
+      "name": "--ink",
+      "value": "#111418",
+      "raw": "#111418",
+      "mode": "light",
+      "source": "styles/globals.css:3",
+      "kind": "css-var",
+      "role": "text"
+    },
+    {
+      "name": "--paper",
+      "value": "#F7F5F0",
+      "raw": "#F7F5F0",
+      "mode": "light",
+      "source": "styles/globals.css:3",
+      "kind": "css-var",
+      "role": "background"
+    },
+    {
+      "name": "--background",
+      "value": "#F7F5F0",
+      "raw": "#F7F5F0",
+      "mode": "light",
+      "source": "styles/globals.css:4",
+      "kind": "css-var",
+      "role": "background"
+    },
+    {
+      "name": "--foreground",
+      "value": "#111418",
+      "raw": "#111418",
+      "mode": "light",
+      "source": "styles/globals.css:4",
+      "kind": "css-var",
+      "role": "text"
+    },
+    {
+      "name": "--primary",
+      "value": "#1F8A70",
+      "raw": "#1F8A70",
+      "mode": "light",
+      "source": "styles/globals.css:4",
+      "kind": "css-var",
+      "role": "primary"
+    },
+    {
+      "name": "--primary-foreground",
+      "value": "#FFFFFF",
+      "raw": "#FFFFFF",
+      "mode": "light",
+      "source": "styles/globals.css:4",
+      "kind": "css-var",
+      "role": "text"
+    },
+    {
+      "name": "--accent",
+      "value": "#F2A541",
+      "raw": "#F2A541",
+      "mode": "light",
+      "source": "styles/globals.css:5",
+      "kind": "css-var",
+      "role": "accent"
+    },
+    {
+      "name": "--card",
+      "value": "#FFFFFF",
+      "raw": "#FFFFFF",
+      "mode": "light",
+      "source": "styles/globals.css:5",
+      "kind": "css-var",
+      "role": "surface"
+    },
+    {
+      "name": "--border",
+      "value": "#E3DFD6",
+      "raw": "#E3DFD6",
+      "mode": "light",
+      "source": "styles/globals.css:5",
+      "kind": "css-var",
+      "role": "border"
+    },
+    {
+      "name": "--destructive",
+      "value": "#D64545",
+      "raw": "#D64545",
+      "mode": "light",
+      "source": "styles/globals.css:5",
+      "kind": "css-var",
+      "role": "error"
+    },
+    {
+      "name": "--success",
+      "value": "#2E9E5B",
+      "raw": "#2E9E5B",
+      "mode": "light",
+      "source": "styles/globals.css:5",
+      "kind": "css-var",
+      "role": "success"
+    },
+    {
+      "name": "--background",
+      "value": "#0F1412",
+      "raw": "#0F1412",
+      "mode": "dark",
+      "source": "styles/globals.css:8",
+      "kind": "css-var",
+      "role": "background"
+    },
+    {
+      "name": "--foreground",
+      "value": "#EEF3F1",
+      "raw": "#EEF3F1",
+      "mode": "dark",
+      "source": "styles/globals.css:8",
+      "kind": "css-var",
+      "role": "text"
+    },
+    {
+      "name": "--primary",
+      "value": "#3FBF9B",
+      "raw": "#3FBF9B",
+      "mode": "dark",
+      "source": "styles/globals.css:8",
+      "kind": "css-var",
+      "role": "primary"
+    },
+    {
+      "name": "--card",
+      "value": "#18201D",
+      "raw": "#18201D",
+      "mode": "dark",
+      "source": "styles/globals.css:8",
+      "kind": "css-var",
+      "role": "surface"
+    },
+    {
+      "name": "--border",
+      "value": "#26302C",
+      "raw": "#26302C",
+      "mode": "dark",
+      "source": "styles/globals.css:8",
+      "kind": "css-var",
+      "role": "border"
+    }
+  ],
+  "product": "Tallyboard",
+  "discoveredFrom": {
+    "codebase": true,
+    "screens": 2,
+    "screensSource": "captured"
+  }
+}

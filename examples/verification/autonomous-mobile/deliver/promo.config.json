@@ -1,0 +1,38 @@
+{
+  "product": {
+    "root": "../tallyboard-app",
+    "name": "Tallyboard"
+  },
+  "decided": [
+    "product",
+    "reference",
+    "audio",
+    "provider",
+    "formats",
+    "runtime"
+  ],
+  "reference": {
+    "kind": "none",
+    "source": null
+  },
+  "inspiration": {
+    "url": null
+  },
+  "audio": {
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "voice": {
+    "provider": "none"
+  },
+  "format": {
+    "aspects": [
+      "9:16"
+    ]
+  },
+  "duration": {
+    "min": 10,
+    "max": 20
+  }
+}

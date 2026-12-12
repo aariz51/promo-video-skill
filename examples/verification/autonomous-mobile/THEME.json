@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "original": {
+    "modes": {
+      "light": {
+        "surface": {
+          "value": "#FFFFFF",
+          "source": "lib/main.dart:10",
+          "token": "surface",
+          "verified": true
+        },
+        "primary": {
+          "value": "#1F8A70",
+          "source": "lib/main.dart:4",
+          "token": "brand",
+          "verified": true
+        },
+        "background": {
+          "value": "#F7F5F0",
+          "source": "lib/main.dart:5",
+          "token": "paper",
+          "verified": true
+        },
+        "text": {
+          "value": "#111418",
+          "source": "lib/main.dart:6",
+          "token": "ink",
+          "verified": true
+        }
+      },
+      "dark": {
+        "primary": {
+          "value": "#3FBF9B",
+          "source": "lib/main.dart:16",
+          "token": "seedColor",
+          "verified": true
+        },
+        "background": {
+          "value": "#0F1412",
+          "source": "lib/main.dart:17",
+          "token": "scaffoldBackgroundColor",
+          "verified": true
+        }
+      }
+    },
+    "defaultMode": "light",
+    "hasDarkMode": true,
+    "sampled": {
+      "dominant": "#F4F4F4",
+      "vivid": "#1C8C74",
+      "screens": 3
+    },
+    "corroboration": [
+      {
+        "role": "background",
+        "token": "#F7F5F0",
+        "sampled": "#F4F4F4",
+        "agrees": true,
+        "distance": 0.012
+      },
+      {
+        "role": "primary",
+        "token": "#1F8A70",
+        "sampled": "#1C8C74",
+        "agrees": true,
+        "distance": 0.012
+      }
+    ],
+    "tokens": 6,
+    "gradients": 0,
+    "unknown": [
+      "light.border",
+      "dark.surface",
+      "dark.text",
+      "dark.border"
+    ],
+    "classification": [
+      {
+        "label": "Material-inspired",
+        "evidence": "Material components (MUI / Flutter)"
+      }
+    ]
+  },
+  "typography": {
+    "families": [],
+    "fontFiles": [],
+    "faces": []
+  },
+  "ui": {
+    "radius": null,
+    "radii": {},
+    "counts": {},
+    "tailwindClasses": {},
+    "iconLibraries": [],
+    "motionLibraries": [],
+    "uiKits": [],
+    "evidence": {}
+  },
+  "promo": {
+    "mode": "light",
+    "preset": "paper",
+    "dark": false,
+    "ground": "#F7F5F0",
+    "ground2": "#FFFFFF",
+    "ink": "#111418",
+    "inkSoft": "#727273",
+    "line": "#D2D1CD",
+    "accent": "#1F8A70",
+    "fontHead": "Inter",
+    "fontFile": null,
+    "allowed": [
+      "soft light pools in the accent",
+      "depth and parallax",
+      "subtle grain and vignette"
+    ],
+    "notes": [
+      "the product declares no font of its own (platform default); Inter is used for the film's type"
+    ]
+  },
+  "motion": null,
+  "tokenList": [
+    {
+      "name": "surface",
+      "value": "#FFFFFF",
+      "raw": "0xFFFFFFFF",
+      "mode": "light",
+      "source": "lib/main.dart:10",
+      "kind": "flutter",
+      "role": "surface"
+    },
+    {
+      "name": "seedColor",
+      "value": "#3FBF9B",
+      "raw": "0xFF3FBF9B",
+      "mode": "dark",
+      "source": "lib/main.dart:16",
+      "kind": "flutter",
+      "role": "primary"
+    },
+    {
+      "name": "scaffoldBackgroundColor",
+      "value": "#0F1412",
+      "raw": "0xFF0F1412",
+      "mode": "dark",
+      "source": "lib/main.dart:17",
+      "kind": "flutter",
+      "role": "background"
+    },
+    {
+      "name": "brand",
+      "value": "#1F8A70",
+      "raw": "0xFF1F8A70",
+      "mode": "light",
+      "source": "lib/main.dart:4",
+      "kind": "flutter",
+      "role": "primary"
+    },
+    {
+      "name": "paper",
+      "value": "#F7F5F0",
+      "raw": "0xFFF7F5F0",
+      "mode": "light",
+      "source": "lib/main.dart:5",
+      "kind": "flutter",
+      "role": "background"
+    },
+    {
+      "name": "ink",
+      "value": "#111418",
+      "raw": "0xFF111418",
+      "mode": "light",
+      "source": "lib/main.dart:6",
+      "kind": "flutter",
+      "role": "text"
+    }
+  ],
+  "product": "Tallyboard",
+  "discoveredFrom": {
+    "codebase": true,
+    "screens": 3,
+    "screensSource": "captured"
+  }
+}

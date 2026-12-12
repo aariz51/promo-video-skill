@@ -1,0 +1,218 @@
+{
+  "source": "https://youtu.be/9sMVY15d7BA",
+  "canonical": "https://www.youtube.com/watch?v=9sMVY15d7BA",
+  "videoId": "9sMVY15d7BA",
+  "title": "This AI Doesn't Just Build Your Website. It Grows It.",
+  "duration": 26.7,
+  "resolution": "1280x720 (av1)",
+  "frames": [
+    {
+      "t": 0.0,
+      "path": "inspiration/watch/frames/frame_0001.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 4.0,
+      "path": "inspiration/watch/frames/frame_0005.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 5.0,
+      "path": "inspiration/watch/frames/frame_0006.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 6.0,
+      "path": "inspiration/watch/frames/frame_0007.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 7.0,
+      "path": "inspiration/watch/frames/frame_0008.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 8.0,
+      "path": "inspiration/watch/frames/frame_0009.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 9.0,
+      "path": "inspiration/watch/frames/frame_0010.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 10.0,
+      "path": "inspiration/watch/frames/frame_0011.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 11.0,
+      "path": "inspiration/watch/frames/frame_0012.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 12.0,
+      "path": "inspiration/watch/frames/frame_0013.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 13.0,
+      "path": "inspiration/watch/frames/frame_0014.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 14.0,
+      "path": "inspiration/watch/frames/frame_0015.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 15.0,
+      "path": "inspiration/watch/frames/frame_0016.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 16.0,
+      "path": "inspiration/watch/frames/frame_0017.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 17.0,
+      "path": "inspiration/watch/frames/frame_0018.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 18.0,
+      "path": "inspiration/watch/frames/frame_0019.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 19.0,
+      "path": "inspiration/watch/frames/frame_0020.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 20.0,
+      "path": "inspiration/watch/frames/frame_0021.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 21.0,
+      "path": "inspiration/watch/frames/frame_0022.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 22.0,
+      "path": "inspiration/watch/frames/frame_0023.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 23.0,
+      "path": "inspiration/watch/frames/frame_0024.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 24.0,
+      "path": "inspiration/watch/frames/frame_0025.jpg",
+      "reason": "uniform"
+    },
+    {
+      "t": 25.0,
+      "path": "inspiration/watch/frames/frame_0026.jpg",
+      "reason": "uniform"
+    }
+  ],
+  "transcript": {
+    "available": true,
+    "source": "12 segments (via captions)",
+    "lines": [
+      {
+        "t": 2.0,
+        "text": "A that builds your website &gt;&gt; [music]"
+      },
+      {
+        "t": 3.0,
+        "text": "&gt;&gt; [music] &gt;&gt; and then grows it."
+      },
+      {
+        "t": 4.0,
+        "text": "&gt;&gt; and then grows it. &gt;&gt; Relume."
+      },
+      {
+        "t": 8.0,
+        "text": "&gt;&gt; Give it [music] a prompt to brief whatever you've got. Watch your website"
+      },
+      {
+        "t": 11.0,
+        "text": "whatever you've got. Watch your website take shape."
+      },
+      {
+        "t": 12.0,
+        "text": "take shape. &gt;&gt; Hit publish. [music]"
+      },
+      {
+        "t": 14.0,
+        "text": "&gt;&gt; Hit publish. [music] &gt;&gt; This is where most stop."
+      },
+      {
+        "t": 17.0,
+        "text": "&gt;&gt; This is where most stop. But with Relume, your site grows with"
+      },
+      {
+        "t": 19.0,
+        "text": "But with Relume, your site grows with you."
+      },
+      {
+        "t": 20.0,
+        "text": "you. &gt;&gt; And look at that."
+      },
+      {
+        "t": 21.0,
+        "text": "&gt;&gt; And look at that. &gt;&gt; You built that."
+      },
+      {
+        "t": 22.0,
+        "text": "&gt;&gt; You built that. &gt;&gt; [music]"
+      }
+    ]
+  },
+  "pacing": {
+    "duration": 26.674,
+    "cuts": [
+      14.25,
+      22.625
+    ],
+    "cutCount": 2,
+    "shotCount": 3,
+    "averageShot": 8.89,
+    "shortestShot": 4.049,
+    "longestShot": 14.25,
+    "quarters": [
+      {
+        "from": 0.0,
+        "to": 6.67,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      },
+      {
+        "from": 6.67,
+        "to": 13.34,
+        "cuts": 0,
+        "cutsPerMinute": 0.0
+      },
+      {
+        "from": 13.34,
+        "to": 20.01,
+        "cuts": 1,
+        "cutsPerMinute": 9.0
+      },
+      {
+        "from": 20.01,
+        "to": 26.67,
+        "cuts": 1,
+        "cutsPerMinute": 9.0
+      }
+    ]
+  },
+  "report": "inspiration/watch-report.md"
+}

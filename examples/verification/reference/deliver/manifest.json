@@ -1,0 +1,110 @@
+{
+  "product": "Tallyboard",
+  "mode": "reference",
+  "qa": "PASS",
+  "audio": {
+    "mode": "effects",
+    "voiceover": false,
+    "soundEffects": true,
+    "music": false
+  },
+  "files": [
+    {
+      "path": "videos/promo-16x9.mp4",
+      "bytes": 2941958,
+      "sha256": "75734bb89ff955fc465cfdc04429ec1a69754a62e4ba9a3cd08be977017ba348"
+    },
+    {
+      "path": "CREATIVE_DIRECTION.md",
+      "bytes": 15673
+    },
+    {
+      "path": "PRODUCT_ANALYSIS.md",
+      "bytes": 1674
+    },
+    {
+      "path": "THEME_ANALYSIS.md",
+      "bytes": 2746
+    },
+    {
+      "path": "THEME.json",
+      "bytes": 8241
+    },
+    {
+      "path": "ASSET_INVENTORY.md",
+      "bytes": 1196
+    },
+    {
+      "path": "SCREENSHOT_MANIFEST.json",
+      "bytes": 6309
+    },
+    {
+      "path": "storyboard.md",
+      "bytes": 1154
+    },
+    {
+      "path": "narration.txt",
+      "bytes": 52
+    },
+    {
+      "path": "product-brief.md",
+      "bytes": 1118
+    },
+    {
+      "path": "timeline.json",
+      "bytes": 2904
+    },
+    {
+      "path": "render-config.json",
+      "bytes": 4543
+    },
+    {
+      "path": "promo.config.json",
+      "bytes": 526
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 1855
+    },
+    {
+      "path": "validation.json",
+      "bytes": 4133
+    },
+    {
+      "path": "screenshots/web-home.png",
+      "bytes": 47748,
+      "source": "captured",
+      "usedInFilm": true
+    },
+    {
+      "path": "screenshots/web-reports.png",
+      "bytes": 38293,
+      "source": "captured",
+      "usedInFilm": true
+    },
+    {
+      "path": "reference/breakdown.json",
+      "bytes": 10777
+    },
+    {
+      "path": "reference/motion-spec.json",
+      "bytes": 1112
+    },
+    {
+      "path": "reference/sheets/scenes-01.jpg",
+      "bytes": 12795
+    },
+    {
+      "path": "reference/sheets/transitions-01.jpg",
+      "bytes": 33707
+    },
+    {
+      "path": "reference/sheets/uniform-01.jpg",
+      "bytes": 26773
+    },
+    {
+      "path": "remotion/",
+      "note": "editable Remotion project (npm ci; npx remotion studio)"
+    }
+  ]
+}
